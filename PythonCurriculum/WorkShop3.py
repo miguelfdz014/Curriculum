@@ -241,23 +241,119 @@
 #
 #     Cleaned name: 'Sarah Davis'
 
+# email = 'alice.johnson@company.com'
+# print(f'Email: {email}')                 # Email: alice.johnson@company.com
+#
+# at_position = email.find('@')
+# print(f'Position of @: {at_position}')   # Position of @: 13
+#
+# username = email[:at_position]
+# print(f'Username: {username}')           # Username: alice.johnson
+#
+# has_at = '@' in email
+# print(f'Has @ symbol: {has_at}')         # Has @ symbol: True
+#
+# has_com = '.com' in email
+# print(f'Has .com: {has_com}')            # Has .com: True
+#
+# messy_name = '  sARaH dAVis  '
+# print(f"Original name: '{messy_name}'")  # Original name: '  sARaH dAVis  '
+#
+# clean_name = messy_name.strip().title()
+# print(f"Cleaned name: '{clean_name}'")   # Cleaned name: 'Sarah Davis'
+
+
+# -----------------------------------------------------------------------------
+# Step 11
+# -----------------------------------------------------------------------------
+# The .lower() method converts all characters in a string to lowercase. This
+# is useful for normalizing email addresses:
+#
+#     upper_greet = 'HELLO WORLD'
+#     lower_greet = upper_greet.lower()
+#     print(lower_greet)  # hello world
+#
+# You can chain .strip() and .lower() on a string the same way:
+#
+#     messy = '  HELLO WORLD  '
+#     clean = messy.strip().lower()
+#     print(clean)  # hello world
+#
+# Task: Create a variable named messy_email and assign it the string
+# SARAH.DAVIS@COMPANY.COM with two leading spaces and two trailing spaces.
+#
+# Then call .strip().lower() on messy_email, assign the result to a variable
+# named clean_email, and print both so that the output reads:
+#
+#     Original email: '  SARAH.DAVIS@COMPANY.COM  '
+#     Cleaned email: 'sarah.davis@company.com'
+
+# email = 'alice.johnson@company.com'
+# print(f'Email: {email}')                 # Email: alice.johnson@company.com
+#
+# at_position = email.find('@')
+# print(f'Position of @: {at_position}')   # Position of @: 13
+#
+# username = email[:at_position]
+# print(f'Username: {username}')           # Username: alice.johnson
+#
+# has_at = '@' in email
+# print(f'Has @ symbol: {has_at}')         # Has @ symbol: True
+#
+# has_com = '.com' in email
+# print(f'Has .com: {has_com}')            # Has .com: True
+#
+# messy_name = '  sARaH dAVis  '
+# print(f"Original name: '{messy_name}'")  # Original name: '  sARaH dAVis  '
+#
+# clean_name = messy_name.strip().title()
+# print(f"Cleaned name: '{clean_name}'")   # Cleaned name: 'Sarah Davis'
+#
+# messy_email = '  SARAH.DAVIS@COMPANY.COM  '
+# clean_email = messy_email.strip().lower()
+# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+
+
+# -----------------------------------------------------------------------------
+# Step 12
+# -----------------------------------------------------------------------------
+# The .upper() method converts all characters in a string to uppercase. This
+# is useful for things like name badges or headings:
+#
+#     name = 'sarah davis'
+#     badge = name.upper()
+#     print(badge)  # SARAH DAVIS
+#
+# Task: Create a variable named name_badge and assign it the result of
+# calling .upper() on clean_name. Then print name_badge so that the output
+# reads: Name badge: SARAH DAVIS
+
 email = 'alice.johnson@company.com'
-print(f'Email: {email}')                 # Email: alice.johnson@company.com
+print(f'Email: {email}')                   # Email: alice.johnson@company.com
 
 at_position = email.find('@')
-print(f'Position of @: {at_position}')   # Position of @: 13
+print(f'Position of @: {at_position}')     # Position of @: 13
 
 username = email[:at_position]
-print(f'Username: {username}')           # Username: alice.johnson
+print(f'Username: {username}')             # Username: alice.johnson
 
 has_at = '@' in email
-print(f'Has @ symbol: {has_at}')         # Has @ symbol: True
+print(f'Has @ symbol: {has_at}')           # Has @ symbol: True
 
 has_com = '.com' in email
-print(f'Has .com: {has_com}')            # Has .com: True
+print(f'Has .com: {has_com}')              # Has .com: True
 
 messy_name = '  sARaH dAVis  '
-print(f"Original name: '{messy_name}'")  # Original name: '  sARaH dAVis  '
+print(f"Original name: '{messy_name}'")    # Original name: '  sARaH dAVis  '
 
 clean_name = messy_name.strip().title()
-print(f"Cleaned name: '{clean_name}'")   # Cleaned name: 'Sarah Davis'
+print(f"Cleaned name: '{clean_name}'")     # Cleaned name: 'Sarah Davis'
+
+messy_email = '  SARAH.DAVIS@COMPANY.COM  '
+clean_email = messy_email.strip().lower()
+print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+
+name_badge = clean_name.upper()
+print(f'Name badge: {name_badge}')         # Name badge: SARAH DAVIS
