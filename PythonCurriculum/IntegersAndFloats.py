@@ -376,3 +376,18 @@
 
 # result_2 = pow(2, 3, 5)  # Equivalent to (2 ** 3) % 5
 # print(result_2)          # 3
+
+# =============================================================================
+#  Review Questions
+# =============================================================================
+
+# Q1: What does the double slash (//) operator do in Python?
+# A:  It divides two numbers and rounds the result down to the nearest whole
+#     number (floor division).
+
+# Q2: Which statement correctly describes integers in Python?
+# A:  Integers represent whole numbers, including positive numbers, negative
+#     numbers, and zero.
+
+# Q3: Which function returns the absolute value of a number?
+# A:  abs()
