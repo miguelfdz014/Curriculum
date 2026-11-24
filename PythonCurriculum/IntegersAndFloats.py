@@ -142,8 +142,8 @@
 #  Float Multiplication  (*)
 # -----------------------------------------------------------------------------
 # Here's how to perform a multiplication operation with floats.
-# Note: floats can't always be stored exactly, so tiny rounding errors
-# like the ...01 below are normal.
+# Note: the ...01 at the end is a small rounding error (see "Floating Point
+# Representation and Rounding Errors" below).
 
 # my_float_1 = 5.4
 # my_float_2 = 12.0
@@ -162,6 +162,24 @@
 
 # float_division = my_float_2 / my_float_1
 # print('Float Division:', float_division)  # Float Division: 2.222222222222222
+
+
+# -----------------------------------------------------------------------------
+#  Floating Point Representation and Rounding Errors
+# -----------------------------------------------------------------------------
+# Sometimes, you might notice that the result of an operation involving
+# floats has more decimal digits than expected. For example, the sum
+# 0.1 + 0.2 equals 0.30000000000000004 instead of 0.3.
+#
+# This happens because numbers are stored in binary format, and some
+# fractions cannot be represented exactly in binary. As a result, they are
+# stored as finite approximations, in the same way the fraction 1/3 cannot
+# be represented with a finite number of digits in decimal and is truncated
+# after a certain number of its infinite digits (0.33333...).
+#
+# This leads to small rounding errors.
+
+# print(0.1 + 0.2)  # 0.30000000000000004
 
 
 # -----------------------------------------------------------------------------
