@@ -255,14 +255,124 @@
 # -----------------------------------------------------------------------------
 # Exponentiation raises a number to the power of another:
 
-my_int_1 = 56
-my_int_2 = 12
+# my_int_1 = 56
+# my_int_2 = 12
 
-my_float_1 = 5.4
-my_float_2 = 12.0
+# my_float_1 = 5.4
+# my_float_2 = 12.0
 
-exp_ints = my_int_1 ** my_int_2
-exp_floats = my_float_1 ** my_float_2
+# exp_ints = my_int_1 ** my_int_2
+# exp_floats = my_float_1 ** my_float_2
 
-print('Integer Exponentiation:', exp_ints)    # Integer Exponentiation: 951166013805414055936
-print('Float Exponentiation:', exp_floats)    # Float Exponentiation: 614787626.1765089
+# print('Integer Exponentiation:', exp_ints)    # Integer Exponentiation: 951166013805414055936
+# print('Float Exponentiation:', exp_floats)    # Float Exponentiation: 614787626.1765089
+
+
+# =============================================================================
+#  Converting Data into Integers or Floats
+# =============================================================================
+# Python also provides built-in functions for converting either numeric data
+# or strings into integers or floats.
+
+
+# -----------------------------------------------------------------------------
+#  float()
+# -----------------------------------------------------------------------------
+# The float() function returns a floating-point number constructed from the
+# given number:
+
+# my_int_1 = 56
+# my_float_1 = float(my_int_1)
+
+# print(my_float_1)        # 56.0
+# print(type(my_float_1))  # <class 'float'>
+
+
+# -----------------------------------------------------------------------------
+#  int()
+# -----------------------------------------------------------------------------
+# The int() function returns an integer constructed from the given number.
+# Note: int() cuts off the decimal part, it does NOT round (12.9 -> 12).
+
+# my_float = 12.92563
+# my_int = int(my_float)
+
+# print(my_int)        # 12
+# print(type(my_int))  # <class 'int'>
+
+
+# -----------------------------------------------------------------------------
+#  Converting Strings
+# -----------------------------------------------------------------------------
+# You can also use the same built-in functions to convert a string into
+# either a float or an integer:
+
+# my_str_int = '45'
+# my_str_float = '7.8'
+
+# converted_int = int(my_str_int)
+# converted_float = float(my_str_float)
+
+# print(converted_int, type(converted_int))      # 45 <class 'int'>
+# print(converted_float, type(converted_float))  # 7.8 <class 'float'>
+
+
+# -----------------------------------------------------------------------------
+#  Infinity  float('inf')
+# -----------------------------------------------------------------------------
+# float() also accepts the special string 'inf', which gives you infinity.
+# This is useful when you need a starting value that is guaranteed to be
+# larger than any number you will compare it with:
+
+# smallest = float('inf')
+# print(smallest)           # inf
+# print(smallest > 10**100)  # True
+
+
+# =============================================================================
+#  Other Built-in Functions for Integers and Floats
+# =============================================================================
+# Here are some other built-in functions Python provides for working with
+# integers and floats.
+
+
+# -----------------------------------------------------------------------------
+#  round()
+# -----------------------------------------------------------------------------
+# round() rounds a number to the specified number of decimal places. By
+# default, it rounds to the nearest integer and returns a whole number with
+# no decimal places:
+
+# my_float_1 = 4.798
+# my_float_2 = 4.253
+
+# rounded_1 = round(my_float_1)     # nearest integer
+# rounded_2 = round(my_float_2, 1)  # 1 decimal place
+
+# print(rounded_1)  # 5
+# print(rounded_2)  # 4.3
+
+
+# -----------------------------------------------------------------------------
+#  abs()
+# -----------------------------------------------------------------------------
+# abs() returns the absolute value of a number (its distance from zero, so
+# it is never negative):
+
+# num = -15
+
+# absolute_value = abs(num)
+# print(absolute_value)  # 15
+
+
+# -----------------------------------------------------------------------------
+#  pow()
+# -----------------------------------------------------------------------------
+# pow() raises a number to the power of another, or performs modular
+# exponentiation when you pass a third argument:
+
+# result_1 = pow(2, 3)     # Equivalent to 2 ** 3
+# print(result_1)          # 8
+
+# result_2 = pow(2, 3, 5)  # Equivalent to (2 ** 3) % 5
+# print(result_2)          # 3
