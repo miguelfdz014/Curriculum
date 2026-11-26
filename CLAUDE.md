@@ -18,7 +18,7 @@ There is no dependency setup. A file can be run directly (`python3 PythonCurricu
 
 Two kinds of files:
 - **Topic notes** (e.g. `AugmentedAssignments.py`, `IntegersAndFloats.py`): explain one concept and end with review questions.
-- **Workshops** (`WorkShop1.py`–`WorkShop3.py`): step-by-step exercises. Each step's task is written as a comment. Some workshops end with a block of live, uncommented code that puts the steps together.
+- **Workshops** (`WorkShop1.py`–`WorkShop4.py`): step-by-step exercises. Each step's task is written as a comment. Some workshops end with a block of live, uncommented code that puts the steps together.
 
 ## Note format (follow this when creating or cleaning up notes)
 
