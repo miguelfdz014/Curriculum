@@ -56,7 +56,8 @@
 # my_int_2 = 4
 
 # product_ints = my_int_1 * my_int_2
-# print('Integer Multiplication:', product_ints)  # Integer Multiplication: 48
+# print('Integer Multiplication:', product_ints)
+# # Integer Multiplication: 48
 
 
 # -----------------------------------------------------------------------------
@@ -149,7 +150,8 @@
 # my_float_2 = 12.0
 
 # float_multiplication = my_float_2 * my_float_1
-# print('Float Multiplication:', float_multiplication)  # Float Multiplication: 64.80000000000001
+# print('Float Multiplication:', float_multiplication)
+# # Float Multiplication: 64.80000000000001
 
 
 # -----------------------------------------------------------------------------
@@ -246,8 +248,10 @@
 # floor_div_ints = my_int_1 // my_int_2
 # floor_div_floats = my_float_2 // my_float_1
 
-# print('Integer Floor Division:', floor_div_ints)    # Integer Floor Division: 4
-# print('Float Floor Division:', floor_div_floats)    # Float Floor Division: 2.0
+# print('Integer Floor Division:', floor_div_ints)
+# # Integer Floor Division: 4
+# print('Float Floor Division:', floor_div_floats)
+# # Float Floor Division: 2.0
 
 
 # -----------------------------------------------------------------------------
@@ -264,8 +268,10 @@
 # exp_ints = my_int_1 ** my_int_2
 # exp_floats = my_float_1 ** my_float_2
 
-# print('Integer Exponentiation:', exp_ints)    # Integer Exponentiation: 951166013805414055936
-# print('Float Exponentiation:', exp_floats)    # Float Exponentiation: 614787626.1765089
+# print('Integer Exponentiation:', exp_ints)
+# # Integer Exponentiation: 951166013805414055936
+# print('Float Exponentiation:', exp_floats)
+# # Float Exponentiation: 614787626.1765089
 
 
 # =============================================================================
@@ -292,7 +298,7 @@
 #  int()
 # -----------------------------------------------------------------------------
 # The int() function returns an integer constructed from the given number.
-# Note: int() cuts off the decimal part, it does NOT round (12.9 -> 12).
+# Note: int() cuts off the decimal part; it does NOT round (12.9 -> 12).
 
 # my_float = 12.92563
 # my_int = int(my_float)
@@ -376,6 +382,7 @@
 
 # result_2 = pow(2, 3, 5)  # Equivalent to (2 ** 3) % 5
 # print(result_2)          # 3
+
 
 # =============================================================================
 #  Review Questions

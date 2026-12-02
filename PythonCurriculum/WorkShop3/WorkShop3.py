@@ -1,10 +1,10 @@
 # =============================================================================
-# Workshop 3 - Working with Methods
+#  Workshop 3: Working with Methods
 # =============================================================================
 
 
 # -----------------------------------------------------------------------------
-# Step 1
+#  Step 1
 # -----------------------------------------------------------------------------
 # In this workshop, you will practice working with methods.
 #
@@ -15,7 +15,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 2
+#  Step 2
 # -----------------------------------------------------------------------------
 # Remember from a previous workshop that you can use an f-string to include a
 # variable inside a string by writing an f before the opening quote and
@@ -32,7 +32,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 3
+#  Step 3
 # -----------------------------------------------------------------------------
 # Sometimes, you may want to find the position of a specific character inside
 # a string. Python provides the built-in .find() method for this purpose. It
@@ -55,7 +55,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 4
+#  Step 4
 # -----------------------------------------------------------------------------
 # Now that you know the position of @ in the email, you can extract the
 # username, which is placed before the @ sign.
@@ -81,7 +81,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 5
+#  Step 5
 # -----------------------------------------------------------------------------
 # You can check whether a substring exists inside a string using the in
 # keyword. It returns True if the substring exists and False otherwise. Here
@@ -108,7 +108,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 6
+#  Step 6
 # -----------------------------------------------------------------------------
 # Task: Create another variable named has_com that checks if .com is in
 # email. Then print has_com so that the output reads: Has .com: True
@@ -130,7 +130,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 7
+#  Step 7
 # -----------------------------------------------------------------------------
 # Real-world data is often messy, with extra spaces and inconsistent casing.
 #
@@ -156,7 +156,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 8
+#  Step 8
 # -----------------------------------------------------------------------------
 # Task: Print messy_name so that the output reads:
 #
@@ -185,7 +185,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 9
+#  Step 9
 # -----------------------------------------------------------------------------
 # The .title() method capitalizes the first letter of each word. Here is an
 # example:
@@ -219,7 +219,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 10
+#  Step 10
 # -----------------------------------------------------------------------------
 # The .strip() method removes whitespace from both ends of a string:
 #
@@ -264,7 +264,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 11
+#  Step 11
 # -----------------------------------------------------------------------------
 # The .lower() method converts all characters in a string to lowercase. This
 # is useful for normalizing email addresses:
@@ -316,7 +316,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 12
+#  Step 12
 # -----------------------------------------------------------------------------
 # The .upper() method converts all characters in a string to uppercase. This
 # is useful for things like name badges or headings:
@@ -360,7 +360,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 13
+#  Step 13
 # -----------------------------------------------------------------------------
 # You already used .find() and slicing on the email variable. Now you will
 # use the same technique on clean_email.
@@ -409,7 +409,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 14
+#  Step 14
 # -----------------------------------------------------------------------------
 # The .replace(old, new) method replaces every occurrence of the substring
 # old with the substring new. You can also chain it with other methods. Here
@@ -462,7 +462,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 15
+#  Step 15
 # -----------------------------------------------------------------------------
 # You can also use .replace() to remove unwanted characters, for example
 # removing dashes from a phone number:
@@ -522,7 +522,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 16
+#  Step 16
 # -----------------------------------------------------------------------------
 # The .split(separator) method splits a string into a list of substrings at
 # each occurrence of separator. Here is an example:
@@ -586,7 +586,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 17
+#  Step 17
 # -----------------------------------------------------------------------------
 # The .join(list) method is the opposite of .split(). It joins a list of
 # strings into one string, using the string it is called on as the separator.
@@ -653,7 +653,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 18
+#  Step 18
 # -----------------------------------------------------------------------------
 # Sometimes you need to check how a string starts. Python provides the
 # .startswith() method for this. It returns True if the string begins with
@@ -721,7 +721,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 19
+#  Step 19
 # -----------------------------------------------------------------------------
 # You might also need to check how a string ends. Python provides the
 # .endswith() method for this. It returns True if the string ends with the
@@ -789,7 +789,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 20
+#  Step 20
 # -----------------------------------------------------------------------------
 # Task: Print employee_code, starts_with_emp, clean_email, and ends_with_com
 # so that the output reads:
@@ -859,7 +859,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 21
+#  Step 21
 # -----------------------------------------------------------------------------
 # The .count(substring) method returns the number of non-overlapping
 # occurrences of a substring in a string. Here is an example:
@@ -934,7 +934,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 22
+#  Step 22
 # -----------------------------------------------------------------------------
 # Task: Print dot_count and dash_count so that the output reads:
 #

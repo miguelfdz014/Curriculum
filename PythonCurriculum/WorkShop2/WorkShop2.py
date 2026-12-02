@@ -1,10 +1,10 @@
 # =============================================================================
-# Workshop 2 - Working with Strings
+#  Workshop 2: Working with Strings
 # =============================================================================
 
 
 # -----------------------------------------------------------------------------
-# Step 1
+#  Step 1
 # -----------------------------------------------------------------------------
 # Strings are sequences of characters used to store text. As you might recall
 # from previous lessons, you can create a string by enclosing text in either
@@ -23,7 +23,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 2
+#  Step 2
 # -----------------------------------------------------------------------------
 # In Python, you can combine strings using the + operator. This is called
 # concatenation. Here is an example:
@@ -42,7 +42,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 3
+#  Step 3
 # -----------------------------------------------------------------------------
 # If you concatenate two strings like 'John' + 'Doe', the result is 'JohnDoe',
 # with no space in between. To fix this, concatenate first_name, a string
@@ -57,7 +57,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 4
+#  Step 4
 # -----------------------------------------------------------------------------
 # Task: Create a variable address to store the employee's address. Assign it
 # the string 123 Main Street, and finally print address.
@@ -72,7 +72,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 5
+#  Step 5
 # -----------------------------------------------------------------------------
 # Your address seems incomplete. You also want to add the apartment number
 # where the employee lives, so you need to modify the variable.
@@ -103,12 +103,12 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 6 - Skipped on purpose
+#  Step 6 (Skipped on purpose)
 # -----------------------------------------------------------------------------
 
 
 # -----------------------------------------------------------------------------
-# Step 7
+#  Step 7
 # -----------------------------------------------------------------------------
 # Task: Create a variable named employee_age and assign it the integer 28.
 
@@ -121,7 +121,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 8
+#  Step 8
 # -----------------------------------------------------------------------------
 # Now you want to create a string that displays the employee's age.
 #
@@ -140,12 +140,12 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 9 - Skipped on purpose
+#  Step 9 (Skipped on purpose)
 # -----------------------------------------------------------------------------
 
 
 # -----------------------------------------------------------------------------
-# Step 10
+#  Step 10
 # -----------------------------------------------------------------------------
 # If you try to concatenate employee_age directly, Python raises:
 #
@@ -173,7 +173,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 11
+#  Step 11
 # -----------------------------------------------------------------------------
 # Task: Complete the sentence by updating the employee_info assignment to
 # also concatenate the string years old at the end, using the + operator.
@@ -191,7 +191,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 12
+#  Step 12
 # -----------------------------------------------------------------------------
 # Now you are going to use the str() function one more time. Just like with
 # the age, you must convert any numeric variable to a string before
@@ -219,7 +219,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 13
+#  Step 13
 # -----------------------------------------------------------------------------
 # Concatenating many strings with + and converting numbers with str() can
 # get messy and hard to read. Python 3.6 introduced f-strings to solve this.
@@ -249,7 +249,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 14
+#  Step 14
 # -----------------------------------------------------------------------------
 # Currently, employee_card only shows the employee's name. Now you are going
 # to add more information to it.
@@ -277,7 +277,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 15
+#  Step 15
 # -----------------------------------------------------------------------------
 # Now it's time to add the final details to the card.
 #
@@ -310,7 +310,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 16
+#  Step 16
 # -----------------------------------------------------------------------------
 # When working with strings, you often need to extract a specific portion of
 # a string. This is called slicing. The syntax is string[start:stop], where:
@@ -347,7 +347,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 17
+#  Step 17
 # -----------------------------------------------------------------------------
 # You can slice from any part of a string, not just the beginning, which is
 # helpful in many cases.
@@ -382,7 +382,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 18 - Final step
+#  Step 18 (Final)
 # -----------------------------------------------------------------------------
 # You can also use negative numbers to slice from the end of a string. For
 # example, -1 refers to the last character, -2 refers to the second-to-last

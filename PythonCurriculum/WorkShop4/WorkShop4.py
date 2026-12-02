@@ -1,10 +1,10 @@
 # =============================================================================
-# Workshop 4 - Build a Bill Splitter
+#  Workshop 4: Build a Bill Splitter
 # =============================================================================
 
 
 # -----------------------------------------------------------------------------
-# Step 1
+#  Step 1
 # -----------------------------------------------------------------------------
 # In this workshop, you will practice working with numbers and mathematical
 # operations to build a bill splitter. This tool will calculate how much each
@@ -19,7 +19,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 2
+#  Step 2
 # -----------------------------------------------------------------------------
 # Next, you need to account for the number of people sharing the bill. Store
 # this value in a variable, as you did in the previous step.
@@ -32,7 +32,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 3
+#  Step 3
 # -----------------------------------------------------------------------------
 # Each course has a cost. You need to store these amounts in variables to use
 # them later. Since these amounts include cents, you will use the float type.
@@ -49,7 +49,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 4
+#  Step 4
 # -----------------------------------------------------------------------------
 # Now that you have stored the individual costs, you can calculate the total.
 # Recall that the += operator adds a value to an existing variable and updates
@@ -84,7 +84,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 5
+#  Step 5
 # -----------------------------------------------------------------------------
 # The total is correct, but money is usually shown with exactly two decimal
 # places. You can control how a number is displayed by using a format
@@ -105,7 +105,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 6
+#  Step 6
 # -----------------------------------------------------------------------------
 # The service was excellent, so the group decides to leave a 25% tip. To
 # calculate a percentage in Python, you can multiply the total by the decimal
@@ -131,7 +131,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 7
+#  Step 7
 # -----------------------------------------------------------------------------
 # Task: Use the += operator to add tip to running_total. Then use an f-string
 # to print Total with tip: followed by a space and running_total formatted to
@@ -151,7 +151,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 8
+#  Step 8
 # -----------------------------------------------------------------------------
 # With the tip now included, you have the final amount for the entire group.
 # Now you have to determine how much each person owes by dividing the total
@@ -188,7 +188,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 9
+#  Step 9
 # -----------------------------------------------------------------------------
 # The :.2f format specifier you've been using only changes how numbers are
 # displayed. The values themselves still have all their decimal places. To get
@@ -233,7 +233,7 @@
 
 
 # -----------------------------------------------------------------------------
-# Step 10
+#  Step 10
 # -----------------------------------------------------------------------------
 # Notice that each_pays was displayed as 62.1 instead of 62.10. That's because
 # round() returns a float, and Python doesn't print trailing zeros for floats.
