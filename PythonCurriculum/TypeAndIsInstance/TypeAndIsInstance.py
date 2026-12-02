@@ -104,4 +104,6 @@ print(isinstance(account_balance, (int, float)))  # True
 # A: isinstance()
 
 # Q: What will be returned in this use of the isinstance() function?
+#        account_balance = 12
+#        isinstance(account_balance, (int, float))
 # A: True
