@@ -809,24 +809,176 @@
 # to the nested if seat_type == 'Premium': statement and update the
 # service_charges value to 1 inside the else body. Make sure to keep the else
 # indented by four spaces so it stays inside the outer if statement body.
-#
-# The final solution below is left uncommented so you can run this file.
 
+# base_price = 15
+# age = 21
+# seat_type = 'Gold'
+# show_time = 'Evening'
+#
+# if age > 17:
+#     print('User is eligible to book a ticket')
+#     # User is eligible to book a ticket
+#
+# if age >= 21:
+#     print('User is eligible for Evening shows')
+#     # User is eligible for Evening shows
+# else:
+#     print('User is not eligible for Evening shows')
+#
+# is_member = False
+# is_weekend = False
+#
+# discount = 0
+# if is_member and age >= 21:
+#     discount = 3
+#     print('User qualifies for membership discount')
+# else:
+#     print('User does not qualify for membership discount')
+#     # User does not qualify for membership discount
+# print(f'Discount: {discount:.2f}')  # Discount: 0.00
+#
+# extra_charges = 0
+# if show_time == 'Evening' or is_weekend:
+#     extra_charges = 2
+#     print('Extra charges will be applied')
+#     # Extra charges will be applied
+# else:
+#     print('No extra charges will be applied')
+# print(f'Extra charges: {extra_charges:.2f}')  # Extra charges: 2.00
+#
+# if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
+#     print('Ticket booking condition satisfied')
+#     # Ticket booking condition satisfied
+#     service_charges = 0
+#     if seat_type == 'Premium':
+#         service_charges = 5
+#     else:
+#         service_charges = 1
+# else:
+#     print('Ticket booking failed due to restrictions')
+
+
+# -----------------------------------------------------------------------------
+#  Step 20
+# -----------------------------------------------------------------------------
+# The if...elif...else statement is used to check multiple conditions in
+# order. Python checks each condition from top to bottom and runs the body of
+# the first one that is True:
+#
+#     if condition1:
+#         # code to execute if condition1 is True
+#     elif condition2:
+#         # code to execute if condition1 is False and condition2 is True
+#     else:
+#         # code to execute if all conditions are False
+#
+# Task: Still inside the body of the outer if statement, add an elif clause
+# between the if seat_type == 'Premium': and else: lines, and check if
+# seat_type is equal to Gold. Inside the body of the elif clause, update the
+# value of service_charges to 3.
+#
+# Below the nested if...elif...else statement, use an f-string to print
+# Service charges: followed by a space and service_charges formatted to two
+# decimal places. Then check the output in the terminal.
+
+# base_price = 15
+# age = 21
+# seat_type = 'Gold'
+# show_time = 'Evening'
+#
+# if age > 17:
+#     print('User is eligible to book a ticket')
+#     # User is eligible to book a ticket
+#
+# if age >= 21:
+#     print('User is eligible for Evening shows')
+#     # User is eligible for Evening shows
+# else:
+#     print('User is not eligible for Evening shows')
+#
+# is_member = False
+# is_weekend = False
+#
+# discount = 0
+# if is_member and age >= 21:
+#     discount = 3
+#     print('User qualifies for membership discount')
+# else:
+#     print('User does not qualify for membership discount')
+#     # User does not qualify for membership discount
+# print(f'Discount: {discount:.2f}')  # Discount: 0.00
+#
+# extra_charges = 0
+# if show_time == 'Evening' or is_weekend:
+#     extra_charges = 2
+#     print('Extra charges will be applied')
+#     # Extra charges will be applied
+# else:
+#     print('No extra charges will be applied')
+# print(f'Extra charges: {extra_charges:.2f}')  # Extra charges: 2.00
+#
+# if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
+#     print('Ticket booking condition satisfied')
+#     # Ticket booking condition satisfied
+#     service_charges = 0
+#     if seat_type == 'Premium':
+#         service_charges = 5
+#     elif seat_type == 'Gold':
+#         service_charges = 3
+#     else:
+#         service_charges = 1
+#     print(f'Service charges: {service_charges:.2f}')
+#     # Service charges: 3.00
+# else:
+#     print('Ticket booking failed due to restrictions')
+
+
+# -----------------------------------------------------------------------------
+#  Step 21
+# -----------------------------------------------------------------------------
+# In this final step, you will calculate the final price of the movie ticket
+# using the values calculated in the previous steps.
+#
+# The final ticket price is calculated by adding the extra charges and service
+# charges to the base price, and then subtracting the discount. To subtract
+# one number from another, you can use the subtraction operator (-). You can
+# also combine it with the + operator in the same expression:
+#
+#     total_cost = 50
+#     shipping = 5
+#     coupon = 10
+#
+#     amount_due = total_cost + shipping - coupon
+#     print(amount_due)  # 45
+#
+# Task: Inside the body of the last if statement, below the line that prints
+# the service charges, calculate the final price of the ticket and store it in
+# a variable named final_price.
+#
+# Finally, use an f-string to print Final price of ticket: followed by a space
+# and final_price formatted to two decimal places.
+
+
+# =============================================================================
+#  Final solution (uncommented so you can run this file)
+# =============================================================================
+
+# --- Ticket and user info ---
 base_price = 15
 age = 21
 seat_type = 'Gold'
 show_time = 'Evening'
 
+# --- Age eligibility ---
 if age > 17:
     print('User is eligible to book a ticket')
-    # User is eligible to book a ticket
 
 if age >= 21:
     print('User is eligible for Evening shows')
-    # User is eligible for Evening shows
 else:
     print('User is not eligible for Evening shows')
 
+# --- Membership discount ---
 is_member = False
 is_weekend = False
 
@@ -836,25 +988,42 @@ if is_member and age >= 21:
     print('User qualifies for membership discount')
 else:
     print('User does not qualify for membership discount')
-    # User does not qualify for membership discount
-print(f'Discount: {discount:.2f}')  # Discount: 0.00
+print(f'Discount: {discount:.2f}')
 
+# --- Extra charges (evening or weekend shows) ---
 extra_charges = 0
 if show_time == 'Evening' or is_weekend:
     extra_charges = 2
     print('Extra charges will be applied')
-    # Extra charges will be applied
 else:
     print('No extra charges will be applied')
-print(f'Extra charges: {extra_charges:.2f}')  # Extra charges: 2.00
+print(f'Extra charges: {extra_charges:.2f}')
 
+# --- Booking check, service charges and final price ---
 if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
     print('Ticket booking condition satisfied')
-    # Ticket booking condition satisfied
+
     service_charges = 0
     if seat_type == 'Premium':
         service_charges = 5
+    elif seat_type == 'Gold':
+        service_charges = 3
     else:
         service_charges = 1
+    print(f'Service charges: {service_charges:.2f}')
+
+    final_price = base_price + extra_charges + service_charges - discount
+    print(f'Final price of ticket: {final_price:.2f}')
 else:
     print('Ticket booking failed due to restrictions')
+
+# Expected output:
+# User is eligible to book a ticket
+# User is eligible for Evening shows
+# User does not qualify for membership discount
+# Discount: 0.00
+# Extra charges will be applied
+# Extra charges: 2.00
+# Ticket booking condition satisfied
+# Service charges: 3.00
+# Final price of ticket: 20.00
