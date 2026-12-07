@@ -311,8 +311,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 
 
 # -----------------------------------------------------------------------------
@@ -352,8 +354,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -396,8 +400,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -446,8 +452,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -501,8 +509,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -518,7 +528,8 @@
 # phone = '123-456-7890'
 # phone_clean = phone.replace('-', '')
 # print(f'Phone with dashes: {phone}')     # Phone with dashes: 123-456-7890
-# print(f'Phone without dashes: {phone_clean}')  # Phone without dashes: 1234567890
+# print(f'Phone without dashes: {phone_clean}')
+# # Phone without dashes: 1234567890
 
 
 # -----------------------------------------------------------------------------
@@ -561,8 +572,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -578,11 +591,13 @@
 # phone = '123-456-7890'
 # phone_clean = phone.replace('-', '')
 # print(f'Phone with dashes: {phone}')     # Phone with dashes: 123-456-7890
-# print(f'Phone without dashes: {phone_clean}')  # Phone without dashes: 1234567890
+# print(f'Phone without dashes: {phone_clean}')
+# # Phone without dashes: 1234567890
 #
 # full_address = '123 Main Street, Springfield, IL'
 # address_parts = full_address.split(', ')
-# print(f'Address parts: {address_parts}')  # Address parts: ['123 Main Street', 'Springfield', 'IL']
+# print(f'Address parts: {address_parts}')
+# # Address parts: ['123 Main Street', 'Springfield', 'IL']
 
 
 # -----------------------------------------------------------------------------
@@ -625,8 +640,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -642,14 +659,17 @@
 # phone = '123-456-7890'
 # phone_clean = phone.replace('-', '')
 # print(f'Phone with dashes: {phone}')     # Phone with dashes: 123-456-7890
-# print(f'Phone without dashes: {phone_clean}')  # Phone without dashes: 1234567890
+# print(f'Phone without dashes: {phone_clean}')
+# # Phone without dashes: 1234567890
 #
 # full_address = '123 Main Street, Springfield, IL'
 # address_parts = full_address.split(', ')
-# print(f'Address parts: {address_parts}')  # Address parts: ['123 Main Street', 'Springfield', 'IL']
+# print(f'Address parts: {address_parts}')
+# # Address parts: ['123 Main Street', 'Springfield', 'IL']
 #
 # rejoined = ' | '.join(address_parts)
-# print(f'Rejoined: {rejoined}')           # Rejoined: 123 Main Street | Springfield | IL
+# print(f'Rejoined: {rejoined}')
+# # Rejoined: 123 Main Street | Springfield | IL
 
 
 # -----------------------------------------------------------------------------
@@ -690,8 +710,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -707,14 +729,17 @@
 # phone = '123-456-7890'
 # phone_clean = phone.replace('-', '')
 # print(f'Phone with dashes: {phone}')     # Phone with dashes: 123-456-7890
-# print(f'Phone without dashes: {phone_clean}')  # Phone without dashes: 1234567890
+# print(f'Phone without dashes: {phone_clean}')
+# # Phone without dashes: 1234567890
 #
 # full_address = '123 Main Street, Springfield, IL'
 # address_parts = full_address.split(', ')
-# print(f'Address parts: {address_parts}')  # Address parts: ['123 Main Street', 'Springfield', 'IL']
+# print(f'Address parts: {address_parts}')
+# # Address parts: ['123 Main Street', 'Springfield', 'IL']
 #
 # rejoined = ' | '.join(address_parts)
-# print(f'Rejoined: {rejoined}')           # Rejoined: 123 Main Street | Springfield | IL
+# print(f'Rejoined: {rejoined}')
+# # Rejoined: 123 Main Street | Springfield | IL
 #
 # employee_code = 'EMP-2024-SD'
 # starts_with_emp = employee_code.startswith('EMP')
@@ -757,8 +782,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -774,14 +801,17 @@
 # phone = '123-456-7890'
 # phone_clean = phone.replace('-', '')
 # print(f'Phone with dashes: {phone}')     # Phone with dashes: 123-456-7890
-# print(f'Phone without dashes: {phone_clean}')  # Phone without dashes: 1234567890
+# print(f'Phone without dashes: {phone_clean}')
+# # Phone without dashes: 1234567890
 #
 # full_address = '123 Main Street, Springfield, IL'
 # address_parts = full_address.split(', ')
-# print(f'Address parts: {address_parts}')  # Address parts: ['123 Main Street', 'Springfield', 'IL']
+# print(f'Address parts: {address_parts}')
+# # Address parts: ['123 Main Street', 'Springfield', 'IL']
 #
 # rejoined = ' | '.join(address_parts)
-# print(f'Rejoined: {rejoined}')           # Rejoined: 123 Main Street | Springfield | IL
+# print(f'Rejoined: {rejoined}')
+# # Rejoined: 123 Main Street | Springfield | IL
 #
 # employee_code = 'EMP-2024-SD'
 # starts_with_emp = employee_code.startswith('EMP')
@@ -822,8 +852,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -839,14 +871,17 @@
 # phone = '123-456-7890'
 # phone_clean = phone.replace('-', '')
 # print(f'Phone with dashes: {phone}')     # Phone with dashes: 123-456-7890
-# print(f'Phone without dashes: {phone_clean}')  # Phone without dashes: 1234567890
+# print(f'Phone without dashes: {phone_clean}')
+# # Phone without dashes: 1234567890
 #
 # full_address = '123 Main Street, Springfield, IL'
 # address_parts = full_address.split(', ')
-# print(f'Address parts: {address_parts}')  # Address parts: ['123 Main Street', 'Springfield', 'IL']
+# print(f'Address parts: {address_parts}')
+# # Address parts: ['123 Main Street', 'Springfield', 'IL']
 #
 # rejoined = ' | '.join(address_parts)
-# print(f'Rejoined: {rejoined}')           # Rejoined: 123 Main Street | Springfield | IL
+# print(f'Rejoined: {rejoined}')
+# # Rejoined: 123 Main Street | Springfield | IL
 #
 # employee_code = 'EMP-2024-SD'
 # starts_with_emp = employee_code.startswith('EMP')
@@ -854,7 +889,8 @@
 #
 # print(f'Code: {employee_code}')          # Code: EMP-2024-SD
 # print(f'Starts with EMP: {starts_with_emp}')  # Starts with EMP: True
-# print(f'Clean email: {clean_email}')     # Clean email: sarah.davis@company.com
+# print(f'Clean email: {clean_email}')
+# # Clean email: sarah.davis@company.com
 # print(f'Ends with .com: {ends_with_com}')  # Ends with .com: True
 
 
@@ -894,8 +930,10 @@
 #
 # messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 # clean_email = messy_email.strip().lower()
-# print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-# print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+# print(f"Original email: '{messy_email}'")
+# # Original email: '  SARAH.DAVIS@COMPANY.COM  '
+# print(f"Cleaned email: '{clean_email}'")
+# # Cleaned email: 'sarah.davis@company.com'
 #
 # name_badge = clean_name.upper()
 # print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -911,14 +949,17 @@
 # phone = '123-456-7890'
 # phone_clean = phone.replace('-', '')
 # print(f'Phone with dashes: {phone}')     # Phone with dashes: 123-456-7890
-# print(f'Phone without dashes: {phone_clean}')  # Phone without dashes: 1234567890
+# print(f'Phone without dashes: {phone_clean}')
+# # Phone without dashes: 1234567890
 #
 # full_address = '123 Main Street, Springfield, IL'
 # address_parts = full_address.split(', ')
-# print(f'Address parts: {address_parts}')  # Address parts: ['123 Main Street', 'Springfield', 'IL']
+# print(f'Address parts: {address_parts}')
+# # Address parts: ['123 Main Street', 'Springfield', 'IL']
 #
 # rejoined = ' | '.join(address_parts)
-# print(f'Rejoined: {rejoined}')           # Rejoined: 123 Main Street | Springfield | IL
+# print(f'Rejoined: {rejoined}')
+# # Rejoined: 123 Main Street | Springfield | IL
 #
 # employee_code = 'EMP-2024-SD'
 # starts_with_emp = employee_code.startswith('EMP')
@@ -926,7 +967,8 @@
 #
 # print(f'Code: {employee_code}')          # Code: EMP-2024-SD
 # print(f'Starts with EMP: {starts_with_emp}')  # Starts with EMP: True
-# print(f'Clean email: {clean_email}')     # Clean email: sarah.davis@company.com
+# print(f'Clean email: {clean_email}')
+# # Clean email: sarah.davis@company.com
 # print(f'Ends with .com: {ends_with_com}')  # Ends with .com: True
 #
 # dot_count = clean_email.count('.')
@@ -968,8 +1010,10 @@ print(f"Cleaned name: '{clean_name}'")   # Cleaned name: 'Sarah Davis'
 
 messy_email = '  SARAH.DAVIS@COMPANY.COM  '
 clean_email = messy_email.strip().lower()
-print(f"Original email: '{messy_email}'")  # Original email: '  SARAH.DAVIS@COMPANY.COM  '
-print(f"Cleaned email: '{clean_email}'")   # Cleaned email: 'sarah.davis@company.com'
+print(f"Original email: '{messy_email}'")
+# Original email: '  SARAH.DAVIS@COMPANY.COM  '
+print(f"Cleaned email: '{clean_email}'")
+# Cleaned email: 'sarah.davis@company.com'
 
 name_badge = clean_name.upper()
 print(f'Name badge: {name_badge}')       # Name badge: SARAH DAVIS
@@ -985,14 +1029,17 @@ print(f'Display name: {display_name}')   # Display name: Sarah Davis
 phone = '123-456-7890'
 phone_clean = phone.replace('-', '')
 print(f'Phone with dashes: {phone}')     # Phone with dashes: 123-456-7890
-print(f'Phone without dashes: {phone_clean}')  # Phone without dashes: 1234567890
+print(f'Phone without dashes: {phone_clean}')
+# Phone without dashes: 1234567890
 
 full_address = '123 Main Street, Springfield, IL'
 address_parts = full_address.split(', ')
-print(f'Address parts: {address_parts}')  # Address parts: ['123 Main Street', 'Springfield', 'IL']
+print(f'Address parts: {address_parts}')
+# Address parts: ['123 Main Street', 'Springfield', 'IL']
 
 rejoined = ' | '.join(address_parts)
-print(f'Rejoined: {rejoined}')           # Rejoined: 123 Main Street | Springfield | IL
+print(f'Rejoined: {rejoined}')
+# Rejoined: 123 Main Street | Springfield | IL
 
 employee_code = 'EMP-2024-SD'
 starts_with_emp = employee_code.startswith('EMP')
