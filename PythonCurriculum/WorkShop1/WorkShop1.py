@@ -24,7 +24,7 @@
 # the start of each line of code. Extra spaces will cause an IndentationError
 # and prevent your code from running.
 
-# name = "Alice"
+# name = 'Alice'
 
 
 # -----------------------------------------------------------------------------
@@ -35,7 +35,7 @@
 # Example code:
 
 # greeting = 'Hello World'
-# print(greeting)  # Output: Hello World
+# print(greeting)  # Hello World
 
 # You will learn more about functions in upcoming lessons. For now, know that
 # a function is a reusable block of code that can be called (or invoked) to
@@ -47,8 +47,8 @@
 # Following the example, print the `name` variable. Check the output in the
 # terminal.
 
-# name = "Alice"
-# print(name)
+# name = 'Alice'
+# print(name)                           # Alice
 
 
 # -----------------------------------------------------------------------------
@@ -62,7 +62,7 @@
 # Example code:
 
 # platform = 'freeCodeCamp'
-# print(type(platform))  # Output: <class 'str'>
+# print(type(platform))  # <class 'str'>
 
 # In the example above, the output <class 'str'> means that the variable
 # passed to type() is a string.
@@ -70,9 +70,9 @@
 # Use type() with `name` as its argument and print the output, like the
 # example. The terminal should show that `name` is of type str (string).
 
-# name = "Alice"
-# print(name)
-# print(type(name))
+# name = 'Alice'
+# print(name)                           # Alice
+# print(type(name))                     # <class 'str'>
 
 
 # -----------------------------------------------------------------------------
@@ -86,9 +86,9 @@
 #
 # Declare a variable named `is_student` and assign it the value True.
 
-# name = "Alice"
-# print(name)
-# print(type(name))
+# name = 'Alice'
+# print(name)                           # Alice
+# print(type(name))                     # <class 'str'>
 # is_student = True
 
 
@@ -101,18 +101,18 @@
 # Example code:
 
 # subject = 'Python'
-# print(subject, type(subject))  # Output: Python <class 'str'>
+# print(subject, type(subject))  # Python <class 'str'>
 
 # Print both `is_student` and type(is_student) on the same line using a
 # comma, as shown in the example. The terminal should show the value of
 # `is_student` and its type, bool (boolean).
 
 # name = 'Alice'
-# print(name)
-# print(type(name))
+# print(name)                           # Alice
+# print(type(name))                     # <class 'str'>
 #
 # is_student = True
-# print(is_student, type(is_student))
+# print(is_student, type(is_student))   # True <class 'bool'>
 
 
 # -----------------------------------------------------------------------------
@@ -127,8 +127,8 @@
 # name = 'Alice'
 # is_student = True
 #
-# print(name, type(name))
-# print(is_student, type(is_student))
+# print(name, type(name))               # Alice <class 'str'>
+# print(is_student, type(is_student))   # True <class 'bool'>
 
 
 # -----------------------------------------------------------------------------
@@ -145,9 +145,9 @@
 # is_student = True
 # age = 20
 #
-# print(name, type(name))
-# print(is_student, type(is_student))
-# print(age, type(age))
+# print(name, type(name))               # Alice <class 'str'>
+# print(is_student, type(is_student))   # True <class 'bool'>
+# print(age, type(age))                 # 20 <class 'int'>
 
 
 # -----------------------------------------------------------------------------
@@ -162,7 +162,7 @@
 # Example code:
 
 # x = 10
-# print(isinstance(x, int))  # Output: True
+# print(isinstance(x, int))  # True
 
 # Use isinstance() to check whether `score` is an int, and print the result
 # to the terminal, as shown in the example above.
@@ -172,10 +172,10 @@
 # age = 20
 # score = 80.5
 #
-# print(name, type(name))
-# print(is_student, type(is_student))
-# print(age, type(age))
-# print(isinstance(score, int))
+# print(name, type(name))               # Alice <class 'str'>
+# print(is_student, type(is_student))   # True <class 'bool'>
+# print(age, type(age))                 # 20 <class 'int'>
+# print(isinstance(score, int))         # False
 
 
 # -----------------------------------------------------------------------------
@@ -192,27 +192,31 @@
 # age = 20
 # score = 80.5
 #
-# print(name, type(name))
-# print(is_student, type(is_student))
-# print(age, type(age))
-# print(isinstance(score, float))
+# print(name, type(name))               # Alice <class 'str'>
+# print(is_student, type(is_student))   # True <class 'bool'>
+# print(age, type(age))                 # 20 <class 'int'>
+# print(isinstance(score, float))       # True
 
 
 # -----------------------------------------------------------------------------
-#  Step 10 (Final)
+#  Step 10
 # -----------------------------------------------------------------------------
 # The output is True, confirming that `score` is a float.
 #
 # To complete the report card, print the `score` value along with its data
 # type using a single print() statement.
+#
+# With that, the report card workshop is complete!
+#
+# The final solution below is left uncommented so you can run this file.
 
 name = 'Alice'
 is_student = True
 age = 20
 score = 80.5
 
-print(name, type(name))
-print(is_student, type(is_student))
-print(age, type(age))
-print(isinstance(score, float))
-print(score, type(score))
+print(name, type(name))                 # Alice <class 'str'>
+print(is_student, type(is_student))     # True <class 'bool'>
+print(age, type(age))                   # 20 <class 'int'>
+print(isinstance(score, float))         # True
+print(score, type(score))               # 80.5 <class 'float'>

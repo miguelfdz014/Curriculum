@@ -621,6 +621,194 @@
 # to build an expression checking if age is greater than or equal to 18 and
 # show_time is not Evening. Then use the or operator to combine that
 # expression with the existing condition. Do not create new variables.
+
+# base_price = 15
+# age = 21
+# seat_type = 'Gold'
+# show_time = 'Evening'
+#
+# if age > 17:
+#     print('User is eligible to book a ticket')
+#     # User is eligible to book a ticket
+#
+# if age >= 21:
+#     print('User is eligible for Evening shows')
+#     # User is eligible for Evening shows
+# else:
+#     print('User is not eligible for Evening shows')
+#
+# is_member = False
+# is_weekend = False
+#
+# discount = 0
+# if is_member and age >= 21:
+#     discount = 3
+#     print('User qualifies for membership discount')
+# else:
+#     print('User does not qualify for membership discount')
+#     # User does not qualify for membership discount
+# print(f'Discount: {discount:.2f}')  # Discount: 0.00
+#
+# extra_charges = 0
+# if show_time == 'Evening' or is_weekend:
+#     extra_charges = 2
+#     print('Extra charges will be applied')
+#     # Extra charges will be applied
+# else:
+#     print('No extra charges will be applied')
+# print(f'Extra charges: {extra_charges:.2f}')  # Extra charges: 2.00
+#
+# if age >= 21 or age >= 18 and show_time != 'Evening':
+#     print('Ticket booking condition satisfied')
+#     # Ticket booking condition satisfied
+# else:
+#     print('Ticket booking failed due to restrictions')
+
+
+# -----------------------------------------------------------------------------
+#  Step 17
+# -----------------------------------------------------------------------------
+# There is one more exception to the booking rules: users who are at least 18
+# years old but younger than 21 can book Evening shows if they are members.
+#
+# As you saw in the previous step, and has a higher precedence than or, so
+# conditions joined with and are grouped together as if they were wrapped in
+# parentheses. You can use parentheses () to change how conditions are
+# grouped:
+#
+#     if condition1 and (condition2 or condition3):
+#         # code to execute if the conditions evaluate to True
+#     else:
+#         # code to execute if the conditions evaluate to False
+#
+# Task: Update the condition of the
+# if age >= 21 or age >= 18 and show_time != 'Evening': line to add another
+# condition, using the or operator, that checks if is_member is truthy. Use
+# parentheses () to group the show_time != 'Evening' and is_member conditions
+# together, as shown in the example above.
+
+# base_price = 15
+# age = 21
+# seat_type = 'Gold'
+# show_time = 'Evening'
+#
+# if age > 17:
+#     print('User is eligible to book a ticket')
+#     # User is eligible to book a ticket
+#
+# if age >= 21:
+#     print('User is eligible for Evening shows')
+#     # User is eligible for Evening shows
+# else:
+#     print('User is not eligible for Evening shows')
+#
+# is_member = False
+# is_weekend = False
+#
+# discount = 0
+# if is_member and age >= 21:
+#     discount = 3
+#     print('User qualifies for membership discount')
+# else:
+#     print('User does not qualify for membership discount')
+#     # User does not qualify for membership discount
+# print(f'Discount: {discount:.2f}')  # Discount: 0.00
+#
+# extra_charges = 0
+# if show_time == 'Evening' or is_weekend:
+#     extra_charges = 2
+#     print('Extra charges will be applied')
+#     # Extra charges will be applied
+# else:
+#     print('No extra charges will be applied')
+# print(f'Extra charges: {extra_charges:.2f}')  # Extra charges: 2.00
+#
+# if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
+#     print('Ticket booking condition satisfied')
+#     # Ticket booking condition satisfied
+# else:
+#     print('Ticket booking failed due to restrictions')
+
+
+# -----------------------------------------------------------------------------
+#  Step 18
+# -----------------------------------------------------------------------------
+# In Python, an if statement can also be placed inside the body of another if
+# statement. This is called a nested if statement. A nested if statement lets
+# you check an additional condition only after the first condition has
+# already been satisfied: the inner if statement runs only if the outer if
+# condition is true.
+#
+#     if condition1:
+#         # code to execute if condition1 is True
+#         if condition2:
+#             # code to execute if both conditions are True
+#
+# Now you will calculate service charges based on the type of seat the user
+# has selected.
+#
+# Task: Inside the body of the last if statement, below the
+# print('Ticket booking condition satisfied') line, create a variable named
+# service_charges and set it to 0. Make sure to indent your code by four
+# spaces to keep it inside the outer if statement body.
+#
+# Then create a nested if statement to check if seat_type is equal to
+# Premium. Inside the body of the nested if statement, update the
+# service_charges value to 5.
+
+# base_price = 15
+# age = 21
+# seat_type = 'Gold'
+# show_time = 'Evening'
+#
+# if age > 17:
+#     print('User is eligible to book a ticket')
+#     # User is eligible to book a ticket
+#
+# if age >= 21:
+#     print('User is eligible for Evening shows')
+#     # User is eligible for Evening shows
+# else:
+#     print('User is not eligible for Evening shows')
+#
+# is_member = False
+# is_weekend = False
+#
+# discount = 0
+# if is_member and age >= 21:
+#     discount = 3
+#     print('User qualifies for membership discount')
+# else:
+#     print('User does not qualify for membership discount')
+#     # User does not qualify for membership discount
+# print(f'Discount: {discount:.2f}')  # Discount: 0.00
+#
+# extra_charges = 0
+# if show_time == 'Evening' or is_weekend:
+#     extra_charges = 2
+#     print('Extra charges will be applied')
+#     # Extra charges will be applied
+# else:
+#     print('No extra charges will be applied')
+# print(f'Extra charges: {extra_charges:.2f}')  # Extra charges: 2.00
+#
+# if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
+#     print('Ticket booking condition satisfied')
+#     # Ticket booking condition satisfied
+#     service_charges = 0
+#     if seat_type == 'Premium':
+#         service_charges = 5
+# else:
+#     print('Ticket booking failed due to restrictions')
+
+
+# -----------------------------------------------------------------------------
+#  Step 19
+# -----------------------------------------------------------------------------
+# Task: Still inside the body of the outer if statement, add an else clause
+# to the nested if seat_type == 'Premium': statement and update the
+# service_charges value to 1 inside the else body. Make sure to keep the else
+# indented by four spaces so it stays inside the outer if statement body.
 #
 # The final solution below is left uncommented so you can run this file.
 
@@ -660,8 +848,13 @@ else:
     print('No extra charges will be applied')
 print(f'Extra charges: {extra_charges:.2f}')  # Extra charges: 2.00
 
-if age >= 21 or age >= 18 and show_time != 'Evening':
+if age >= 21 or age >= 18 and (show_time != 'Evening' or is_member):
     print('Ticket booking condition satisfied')
     # Ticket booking condition satisfied
+    service_charges = 0
+    if seat_type == 'Premium':
+        service_charges = 5
+    else:
+        service_charges = 1
 else:
     print('Ticket booking failed due to restrictions')

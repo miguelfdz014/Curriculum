@@ -382,7 +382,7 @@
 
 
 # -----------------------------------------------------------------------------
-#  Step 18 (Final)
+#  Step 18
 # -----------------------------------------------------------------------------
 # You can also use negative numbers to slice from the end of a string. For
 # example, -1 refers to the last character, -2 refers to the second-to-last
@@ -397,6 +397,8 @@
 # number. Finally, print last_three to the terminal.
 #
 # With that, the employee card workshop is complete!
+#
+# The final solution below is left uncommented so you can run this file.
 
 first_name = 'John'
 last_name = 'Doe'
@@ -414,7 +416,8 @@ print(experience_info)  # Experience: 5 years
 position = 'Data Analyst'
 salary = 75000
 employee_card = f'Employee: {full_name} | Age: {employee_age} | Position: {position} | Salary: ${salary}'
-print(employee_card)    # Employee: John Doe | Age: 28 | Position: Data Analyst | Salary: $75000
+print(employee_card)
+# Employee: John Doe | Age: 28 | Position: Data Analyst | Salary: $75000
 
 employee_code = 'DEV-2026-JD-001'
 department = employee_code[0:3]
