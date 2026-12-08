@@ -1,0 +1,33 @@
+{
+  "checkpoints": [
+    {
+      "number": 1,
+      "date": "2026-12-08",
+      "files": [
+        "Checkpoint-01_2026-12-08.pdf",
+        "Checkpoint-01_2026-12-08.md"
+      ],
+      "modules": {
+        "Description": "bd397096335af88e3dd73687420928f9f49df1e9bef312152c01ea947ca4d435",
+        "Variables": "bf8846f3bbcbad6892773d3659b18c02d324d0b55fda398bfd2c45333ada60e6",
+        "DataTypes": "3e4e29efa09a8e85afda26f4e21684629c98ea87b3163fcdf48c320ebbdaee97",
+        "TypeAndIsInstance": "3090d316788a96dfbae2fca9ecdbb59d50846beb3ba2c6f40a42243dbcf0dc00",
+        "Print": "a1823a6d41a332cc5fb274b2d758ae2f724e21f50cefd32d296a88fadc58731b",
+        "WorkShop1": "8671f3b830c75b11dc5662f7e50dbc7f36776405bd4a0c5e1bee88da57f32cd5",
+        "ConcatenationAndInterpolation": "8fa87cc54fcde1c7552ebd21b0fb64e87cfad9f1d20db8b6ee85d878b4a6bca8",
+        "StringSlicing": "7fcf3601c73433cec74666adf7bf4b5bd105d628670f3cab7d3fe82571575d13",
+        "WorkShop2": "ef58c2817943c99a2e35721fd3da4d3f7bb4d351a79753644fa59ac4bc863d3f",
+        "StringsMethods": "4d47d9b8f9163c1035c8f87784c6e5e72161c60fd6e2dababb824f91ef80dcd4",
+        "WorkShop3": "88096f652d44b1fe2eb365e5e793564457f433c6fab16d3f2ac42e9742141652",
+        "IntegersAndFloats": "e9e9a16fa72d708415c3d346b02122e626ba345ebb8bea53b80f14c11049df82",
+        "AugmentedAssignments": "e2259d5eeb5107d564493af3eb02c9a1bbe46dfa28ddbafabe14477783538f30",
+        "FormatNumbersInFStrings": "45191c374ebfaed85a7dbde56d116e3fd638cb19a2559191638abe4da5ddc9a6",
+        "WorkShop4": "98c3d345438c08745d27d08f828597fedfa319fad6f12f96ad9226c0b5dc6110",
+        "ConditionalStatementsAndComparisonOperators": "89b1db5b753378d8110ea6b9e59af34689bb0f6cb3d142c7d80f5f4a11e5ad6e",
+        "TruthyAndFalsyValuesAndBooleanOperators": "63c5bdbf7561fdb53e139425ae4830296a2aca22c1da841e71fded2d0770cd77",
+        "IdentityOperators": "f98f8a050cf957ae7f768bb8de23d3d3da9f74e376765cfd748186a84741b233",
+        "WorkShop5": "b0adc03fc529f9aceb47cf48facc117b2a5cc6c531bcc0d9d5b68abb55ddfc77"
+      }
+    }
+  ]
+}

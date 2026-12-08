@@ -1,0 +1,43 @@
+# Learning order for checkpoint PDFs.
+# "## Name" starts a unit. Every other line is a module folder name.
+# Modules that exist but are not listed here are added at the end
+# (and the build script warns about them), so add new ones here.
+#
+# Kinds are detected from the folder name:
+#   WorkShop1, WorkShop2...  -> Workshop
+#   Lab<Name>  (LabTipCalculator)  -> Lab: a course problem I solve myself
+#   Test<Name> (TestGuessNumber)   -> Test: my own practice programs
+#   anything else                  -> Lesson
+# Put labs in the unit they belong to. Put tests in a unit at the end:
+#
+# ## My Practice Programs
+# TestGuessNumber
+
+## Python Basics
+Description
+Variables
+DataTypes
+TypeAndIsInstance
+Print
+WorkShop1
+
+## Working with Strings
+ConcatenationAndInterpolation
+StringSlicing
+WorkShop2
+
+## String Methods
+StringsMethods
+WorkShop3
+
+## Numbers
+IntegersAndFloats
+AugmentedAssignments
+FormatNumbersInFStrings
+WorkShop4
+
+## Conditionals and Booleans
+ConditionalStatementsAndComparisonOperators
+TruthyAndFalsyValuesAndBooleanOperators
+IdentityOperators
+WorkShop5
