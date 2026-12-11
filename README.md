@@ -37,7 +37,7 @@ Every program lives in its own folder with a matching file name, e.g. `PythonCur
 | 2. Working with Strings | Concatenation and interpolation, slicing · Workshop 2 |
 | 3. String Methods | Common string methods · Workshop 3 |
 | 4. Numbers | Integers and floats, augmented assignments, formatting numbers in f-strings · Workshop 4 |
-| 5. Conditionals and Booleans | Comparison operators, truthy and falsy values, boolean operators, identity operators · Workshop 5 |
+| 5. Conditionals and Booleans | Comparison operators, truthy and falsy values, boolean operators, identity operators · Workshop 5 · Lab: Travel Weather Planner |
 
 ### Checkpoints
 
