@@ -209,4 +209,5 @@
 # A:  "False" (a non-empty string, so it is truthy).
 
 # Q3: What happens when Python evaluates the expression x or y?
-# A:  It returns x if x is truthy and skips evaluating y.
+# A:  If x is truthy, it returns x and skips evaluating y. Otherwise, it
+#     returns y.

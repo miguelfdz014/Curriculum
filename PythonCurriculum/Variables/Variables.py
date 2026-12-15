@@ -93,7 +93,9 @@ x = 56  # What do you mean by x?
 # A: age = 25
 
 # Q: Which of these is NOT a rule for naming variables?
-# A: Variable names are case-sensitive.
+# A: "Variable names are case-sensitive." This statement is true (age and Age
+#    are two different variables), but it describes how Python treats names,
+#    not a rule you must follow when choosing one.
 
 # Q: Why should you avoid using single-letter variable names?
 # A: They do not communicate the purpose of the variable.
