@@ -358,6 +358,13 @@
 # print(rounded_1)  # 5
 # print(rounded_2)  # 4.3
 
+# Note: When a number is exactly halfway between two integers, round() picks
+# the even one. This is called "round half to even" (or banker's rounding):
+
+# print(round(2.5))  # 2
+# print(round(3.5))  # 4
+# print(round(0.5))  # 0
+
 
 # -----------------------------------------------------------------------------
 #  abs()
