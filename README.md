@@ -38,7 +38,7 @@ Every program lives in its own folder with a matching file name, e.g. `PythonCur
 | 3. String Methods | Common string methods · Workshop 3 |
 | 4. Numbers | Integers and floats, augmented assignments, formatting numbers in f-strings · Workshop 4 |
 | 5. Conditionals and Booleans | Comparison operators, truthy and falsy values, boolean operators, identity operators · Workshop 5 · Lab: Travel Weather Planner |
-| 6. Functions | Built-in functions, defining and calling functions, parameters and arguments, positional and keyword arguments, return values, local and global scope · Workshop 6 |
+| 6. Functions | Built-in functions, defining and calling functions, parameters and arguments, positional and keyword arguments, return values, local and global scope · Workshop 6 · Workshop 7 |
 
 ### Checkpoints
 
