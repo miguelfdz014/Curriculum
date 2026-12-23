@@ -288,26 +288,417 @@
 #
 # Task: Update your str.maketrans() call by concatenating to each argument
 # the uppercase version of the argument itself.
-#
-# Note: This step's code is left uncommented so you can run this file.
 
-# caesar() takes the message to encrypt (text) and how many places to move
-# each letter (shift), and returns the encrypted message.
-def caesar(text, shift):
+# def caesar(text, shift):
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 16
+# -----------------------------------------------------------------------------
+# Now that you've implemented the basic functionality of the cipher, it's
+# time to add some validation. For that, you'll need an if statement.
+#
+# Task: At the beginning of your function body, create an if statement. For
+# now, use True as the condition. Within the if statement body, return the
+# string Shift must be an integer value.
+
+# def caesar(text, shift):
+#     if True:
+#         return 'Shift must be an integer value.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # Shift must be an integer value.
+
+
+# -----------------------------------------------------------------------------
+#  Step 17
+# -----------------------------------------------------------------------------
+# Task: Replace the current condition of your if statement with an
+# isinstance() call. Pass in shift as the first argument and int as the
+# second argument.
+
+# def caesar(text, shift):
+#     if isinstance(shift, int):
+#         return 'Shift must be an integer value.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # Shift must be an integer value.
+
+
+# -----------------------------------------------------------------------------
+#  Step 18
+# -----------------------------------------------------------------------------
+# The not operator reverses a boolean value. It changes True to False and
+# False to True:
+#
+#     print(not True)   # False
+#     print(not False)  # True
+#
+# Task: Use the not operator to fix the condition of the if statement, so
+# that your function returns Shift must be an integer value. only when shift
+# is not an integer.
+
+# def caesar(text, shift):
+#     if not isinstance(shift, int):
+#         return 'Shift must be an integer value.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 19
+# -----------------------------------------------------------------------------
+# Python treats booleans as a special kind of integer: True behaves like 1
+# and False behaves like 0. This means that isinstance() treats boolean
+# values as integers:
+#
+#     print(isinstance(True, int))   # True
+#     print(isinstance(False, int))  # True
+#
+# Because of this, your function currently accepts True and False as shift
+# values.
+#
+# Task: Use the or operator to add a second condition to your if statement
+# that checks if shift is a boolean, with isinstance(shift, bool). This way,
+# your function also returns Shift must be an integer value. when shift is
+# True or False.
+
+# def caesar(text, shift):
+#     if not isinstance(shift, int) or isinstance(shift, bool):
+#         return 'Shift must be an integer value.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 20
+# -----------------------------------------------------------------------------
+# A negative or zero shift should not be accepted by your function.
+#
+# Task: After your first if statement, create another if statement that
+# checks if shift is less than 1 and returns the string Shift must be a
+# positive integer.
+
+# def caesar(text, shift):
+#     if not isinstance(shift, int) or isinstance(shift, bool):
+#         return 'Shift must be an integer value.'
+#
+#     if shift < 1:
+#         return 'Shift must be a positive integer.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 21
+# -----------------------------------------------------------------------------
+# As you've already verified, the shift passed to encrypt the text should be
+# a positive integer. It also cannot exceed 25, the last index of alphabet.
+#
+# Task: Add a second condition to the if statement that checks if shift is
+# greater than 25. Remember that the logical OR in Python is written with
+# the or operator. Also update the returned message to Shift must be an
+# integer between 1 and 25.
+
+# def caesar(text, shift):
+#     if not isinstance(shift, int) or isinstance(shift, bool):
+#         return 'Shift must be an integer value.'
+#
+#     if shift < 1 or shift > 25:
+#         return 'Shift must be an integer between 1 and 25.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 22
+# -----------------------------------------------------------------------------
+# Python allows you to give a parameter a default value, which creates a
+# function that can be called with fewer arguments, or with none at all.
+# Here's a function with a name parameter that has a default value:
+#
+#     def greet(name='Polly'):
+#         return 'Hello ' + name
+#
+#     print(greet())  # Hello Polly
+#
+# Task: Add a third parameter named encrypt to your caesar function and give
+# it a default value of True.
+
+# def caesar(text, shift, encrypt=True):
+#     if not isinstance(shift, int) or isinstance(shift, bool):
+#         return 'Shift must be an integer value.'
+#
+#     if shift < 1 or shift > 25:
+#         return 'Shift must be an integer between 1 and 25.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 23
+# -----------------------------------------------------------------------------
+# You are going to use the parameter added in the previous step to decide
+# whether the function should encrypt the text passed to it (the default
+# behavior, encrypt=True) or decrypt an encrypted message.
+#
+# Task: Create an if statement that checks if encrypt is not truthy. Within
+# the new if statement, set shift to -shift. This makes the shift go in the
+# opposite direction from the encryption process.
+
+# def caesar(text, shift, encrypt=True):
+#     if not isinstance(shift, int) or isinstance(shift, bool):
+#         return 'Shift must be an integer value.'
+#
+#     if shift < 1 or shift > 25:
+#         return 'Shift must be an integer between 1 and 25.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#
+#     if not encrypt:
+#         shift = -shift
+#
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 24
+# -----------------------------------------------------------------------------
+# Task: Declare two functions named encrypt and decrypt, both with text and
+# shift parameters. You'll use encrypt for encryption and decrypt for
+# decryption, which gives each action a descriptive name. From both new
+# functions, return a caesar call that passes in text and shift. In decrypt,
+# also pass False as the third argument.
+
+# def caesar(text, shift, encrypt=True):
+#     if not isinstance(shift, int) or isinstance(shift, bool):
+#         return 'Shift must be an integer value.'
+#
+#     if shift < 1 or shift > 25:
+#         return 'Shift must be an integer between 1 and 25.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#
+#     if not encrypt:
+#         shift = -shift
+#
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# def encrypt(text, shift):
+#     return caesar(text, shift)
+#
+#
+# def decrypt(text, shift):
+#     return caesar(text, shift, False)
+#
+#
+# encrypted_text = caesar('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 25
+# -----------------------------------------------------------------------------
+# Task: It's time to test the encrypt function. Using the same arguments,
+# replace your caesar call with a call to encrypt. You'll see the same output
+# in the terminal.
+
+# def caesar(text, shift, encrypt=True):
+#     if not isinstance(shift, int) or isinstance(shift, bool):
+#         return 'Shift must be an integer value.'
+#
+#     if shift < 1 or shift > 25:
+#         return 'Shift must be an integer between 1 and 25.'
+#
+#     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+#
+#     if not encrypt:
+#         shift = -shift
+#
+#     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
+#     translation_table = str.maketrans(
+#         alphabet + alphabet.upper(),
+#         shifted_alphabet + shifted_alphabet.upper()
+#     )
+#     return text.translate(translation_table)
+#
+#
+# def encrypt(text, shift):
+#     return caesar(text, shift)
+#
+#
+# def decrypt(text, shift):
+#     return caesar(text, shift, False)
+#
+#
+# encrypted_text = encrypt('freeCodeCamp', 3)
+# print(encrypted_text)  # iuhhFrghFdps
+
+
+# -----------------------------------------------------------------------------
+#  Step 26
+# -----------------------------------------------------------------------------
+# Now you are going to test the decrypt function.
+#
+# Task: Replace the value assigned to encrypted_text with the string
+# Pbhentr vf sbhaq va hayvxryl cynprf. which is a message to decrypt. Then
+# declare a variable named decrypted_text and assign it a call to decrypt,
+# with encrypted_text as its first argument and a shift of 13 as the second
+# argument. Finally, print decrypted_text in the terminal.
+#
+# With that, the Caesar cipher is complete!
+
+
+# =============================================================================
+#  Final solution (uncommented so you can run this file)
+# =============================================================================
+
+# --- The cipher ---
+# caesar() moves every letter of text by shift places in the alphabet.
+# encrypt has a default value (True), so callers can leave it out.
+def caesar(text, shift, encrypt=True):
+    # Validation 1: isinstance() checks the type. bool is a kind of int in
+    # Python, so True and False are turned away separately with `or`.
+    if not isinstance(shift, int) or isinstance(shift, bool):
+        # return ends the function early, so the lines below are skipped.
+        return 'Shift must be an integer value.'
+
+    # Validation 2: the shift has to fit inside the 26-letter alphabet.
+    if shift < 1 or shift > 25:
+        return 'Shift must be an integer between 1 and 25.'
+
     alphabet = 'abcdefghijklmnopqrstuvwxyz'
+
+    # To decrypt, move the letters the other way: a negative shift.
+    if not encrypt:
+        shift = -shift
+
     # Slicing: the letters from index shift to the end, then the letters
-    # before index shift, joined with +.
+    # before index shift, joined with +. A negative shift slices from the
+    # end, which is what makes decryption work.
     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
-    # alphabet.upper() gives 'ABC...Z', so the table now maps uppercase
-    # letters too: a -> d and A -> D when shift is 3.
+    # str.maketrans() builds a table that pairs each letter with its shifted
+    # letter. Adding .upper() versions handles capital letters too.
     translation_table = str.maketrans(
         alphabet + alphabet.upper(),
         shifted_alphabet + shifted_alphabet.upper()
     )
-    # translate() returns a new string with every letter swapped using the
-    # table. Characters not in the table (spaces, digits) stay the same.
+    # translate() swaps every letter using the table. Spaces and
+    # punctuation are not in the table, so they stay the same.
     return text.translate(translation_table)
 
 
-encrypted_text = caesar('freeCodeCamp', 3)
-print(encrypted_text)  # iuhhFrghFdps
+# --- Helper functions with descriptive names ---
+# Each one just calls caesar() and returns what it gives back.
+def encrypt(text, shift):
+    return caesar(text, shift)
+
+
+def decrypt(text, shift):
+    # encrypt=False is a keyword argument: it names the parameter it sets.
+    return caesar(text, shift, encrypt=False)
+
+
+# --- Decrypt a secret message ---
+encrypted_text = 'Pbhentr vf sbhaq va hayvxryl cynprf.'
+print(encrypted_text)
+decrypted_text = decrypt(encrypted_text, 13)
+print(decrypted_text)
+
+# Expected output:
+# Pbhentr vf sbhaq va hayvxryl cynprf.
+# Courage is found in unlikely places.
