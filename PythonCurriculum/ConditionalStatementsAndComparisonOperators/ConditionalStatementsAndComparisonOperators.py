@@ -219,3 +219,37 @@
 
 # Q3: What will the expression 3 >= 4 evaluate to?
 # A:  False
+
+
+# =============================================================================
+#  Mini Program: Movie Ticket Price
+# =============================================================================
+# This program picks a ticket price based on age. It proves that comparisons
+# give True or False, and that Python runs only the first block whose
+# condition is true.
+#
+# The code below is left uncommented so you can run this file.
+# Try changing age to 2, 30 or 70 and run it again.
+
+age = 12
+print('Age:', age)  # Age: 12
+
+# Comparisons on their own just answer True or False.
+print('Younger than 13?', age < 13)   # Younger than 13? True
+print('Exactly 13?', age == 13)       # Exactly 13? False
+print('65 or older?', age >= 65)      # 65 or older? False
+
+# Python checks from top to bottom and stops at the first true condition.
+# 12 is also less than 65, but the "Child" block already ran, so the elif
+# below it is skipped.
+if age < 3:
+    print('Toddler: free')
+elif age < 13:
+    print('Child ticket: 5 dollars')  # Child ticket: 5 dollars
+elif age < 65:
+    print('Adult ticket: 10 dollars')
+else:
+    print('Senior ticket: 7 dollars')
+
+# This line is not indented, so it is outside the if and always runs.
+print('Enjoy the movie!')  # Enjoy the movie!

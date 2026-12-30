@@ -166,13 +166,60 @@
 #  Review Questions
 # =============================================================================
 
-# Q: Which methods check whether all letters in a string are uppercase, and
-#    whether all letters are lowercase?
-# A: isupper() and islower().
+# Q1: Which methods check whether all letters in a string are uppercase, and
+#     whether all letters are lowercase?
+# A:  isupper() and islower().
 
-# Q: How can you replace all occurrences of part of a string with another
-#    string?
-# A: Use the replace() method, passing the old text and the new text.
+# Q2: How can you replace all occurrences of part of a string with another
+#     string?
+# A:  Use the replace() method, passing the old text and the new text.
 
-# Q: What does the upper() method do?
-# A: It returns a new string with all characters converted to uppercase.
+# Q3: What does the upper() method do?
+# A:  It returns a new string with all characters converted to uppercase.
+
+
+# =============================================================================
+#  Mini Program: Messy Text Cleaner
+# =============================================================================
+# This program takes a messy sentence and cleans it up, using every method
+# from this lesson. It also proves that methods return a NEW string and leave
+# the original alone.
+#
+# The code below is left uncommented so you can run this file.
+
+messy = '   pYTHON is HARD to learn   '
+
+# Clean the text: strip() cuts the outer spaces, replace() swaps a word.
+clean = messy.strip()
+clean = clean.replace('HARD', 'fun')
+print(clean)  # pYTHON is fun to learn
+
+# Change the capital letters in four different ways.
+shout = clean.upper()
+sentence = clean.capitalize()
+print(shout)          # PYTHON IS FUN TO LEARN
+print(clean.lower())  # python is fun to learn
+print(sentence)       # Python is fun to learn
+print(clean.title())  # Python Is Fun To Learn
+
+# split() cuts the sentence into a list of words. join() glues them back
+# together, using '-' as the glue.
+words = sentence.split()
+print(words)            # ['Python', 'is', 'fun', 'to', 'learn']
+print('-'.join(words))  # Python-is-fun-to-learn
+
+# Ask questions about the text. These methods answer True or False.
+print('Starts with Python?', sentence.startswith('Python'))
+# Starts with Python? True
+print('Ends with learn?', sentence.endswith('learn'))
+# Ends with learn? True
+print('Is shout uppercase?', shout.isupper())  # Is shout uppercase? True
+print('Is shout lowercase?', shout.islower())  # Is shout lowercase? False
+
+# Search the text: find() gives a position, count() gives a total.
+print('Position of fun:', sentence.find('fun'))  # Position of fun: 10
+print('How many n:', sentence.count('n'))        # How many n: 3
+
+# The original never changed. The [ ] make its outer spaces visible.
+print('Original: [' + messy + ']')
+# Original: [   pYTHON is HARD to learn   ]

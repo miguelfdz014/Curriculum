@@ -125,3 +125,46 @@
 #
 # A:  It raises a NameError, because message is local to greet() and does not
 #     exist outside it.
+
+
+# =============================================================================
+#  Mini Program: Shop Till
+# =============================================================================
+# This program runs a small shop till. It proves the difference between local
+# and global variables, and what a function can and cannot change.
+#
+# The code below is left uncommented so you can run this file.
+
+total_sales = 0  # Global: created outside every function
+
+
+def add_sale(price):
+    global total_sales  # Permission to change the global variable
+    tax = price * 0.1   # Local: exists only while this function runs
+    total_sales = total_sales + price + tax
+
+
+def discount(price):
+    price = price - 5  # Changes only the local name, not the original
+    print('Price inside:', price)
+
+
+def add_item(basket):
+    basket.append('milk')  # Changes the list itself, so everyone sees it
+
+
+# The function updates the global variable: 50 + 5 of tax.
+add_sale(50)
+print('Total sales:', total_sales)  # Total sales: 55.0
+
+# print(tax)  # NameError: tax is local to add_sale(), so it is gone
+
+# Reassigning a parameter does not touch the variable we passed in.
+shirt_price = 20
+discount(shirt_price)                # Price inside: 15
+print('Price outside:', shirt_price)  # Price outside: 20
+
+# Changing a list in place does affect the original.
+my_basket = ['bread']
+add_item(my_basket)
+print('Basket:', my_basket)  # Basket: ['bread', 'milk']

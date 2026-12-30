@@ -14,10 +14,10 @@ A personal learning repo for study notes, practice exercises and projects, not a
 
 Each program lives in its own folder with the same name as the file: `PythonCurriculum/<Name>/<Name>.py`. A new note gets a new folder named the same way.
 
-There is no dependency setup. A file can be run directly (`python3 PythonCurriculum/<Name>/<Name>.py`) or checked for syntax (`python3 -m py_compile <file>`), but most files are entirely comments and print nothing.
+There is no dependency setup. A file can be run directly (`python3 PythonCurriculum/<Name>/<Name>.py`) or checked for syntax (`python3 -m py_compile <file>`), and prints the output of the live code at its end. Everything above that code is comments.
 
 Four kinds of files, told apart by folder name, so keep the prefixes exact:
-- **Topic notes / lessons** (e.g. `AugmentedAssignments.py`, `IntegersAndFloats.py`): explain one concept and end with review questions.
+- **Topic notes / lessons** (e.g. `AugmentedAssignments.py`, `IntegersAndFloats.py`): explain one concept, then have review questions, and end with a `Mini Program` of live code. The program's screenshot is `<Name>_output.png`, in the same folder.
 - **Workshops** (`WorkShop1.py`–`WorkShop5.py`): step-by-step exercises from the course. Each step's task is written as a comment. Some workshops end with a block of live, uncommented code that puts the steps together.
 - **Labs** (`Lab01/Lab01.py`, `Lab02/Lab02.py`, ...; numbered in course order with two digits, screenshots named to match, e.g. `Lab01_output.png` and `Lab01_tests.png`): the course gives a problem with no steps, and the user works out the program on their own. Use a `Lab 01: Build a ...` title banner, a section with the problem or user stories (copied from the course), then a `My Solution` section with the user's live, runnable code. Optional extra sections: `What I Learned` or `Review Questions`.
 - **Tests** (`Test<Name>/Test<Name>.py`, e.g. `TestGuessNumber`): the user's own practice programs, made outside the course. They are ordinary code and may skip the banners. A title banner and a short `Goal` section are welcome but not required.
@@ -55,13 +55,26 @@ The usual job is turning a rough, untracked notes file into this house style. Ke
 
 # Q1: Question?
 # A:  Answer.
+
+
+# =============================================================================
+#  Mini Program: Name
+# =============================================================================
+# What the program does and what it proves from the lesson.
+#
+# The code below is left uncommented so you can run this file.
+
+live_code = 1
+print(live_code)  # 1
 ```
 
 - Wrap lines at 79 characters. Use two blank lines between sections.
 - Write code examples as commented-out lines, with the expected output in a trailing `# ...` comment. Run the examples to confirm the outputs are correct.
+- The mini program always comes last, so live code never mixes with the notes. Keep it short and simple, with fixed values (no `input()`) and mostly ideas taught in that lesson or earlier ones. Explain anything newer in the comments.
+- The screenshot shows the program's real output in the same dark terminal window style as the workshop ones. Retake it when the output changes.
 - Workshops use `# Step N` section headers in place of topic names.
 - Name files and their folders in PascalCase with no hyphens or underscores, e.g. `FormatNumbersInFStrings/FormatNumbersInFStrings.py`.
-- For notes in other languages, use the same layout (title banner, sections, review questions) written in that language's comment syntax (`//` in JS, `--` in SQL, `/* */` in CSS, `<!-- -->` in HTML). Real projects are ordinary code and don't follow this format.
+- For notes in other languages, use the same layout (title banner, sections, review questions, mini program) written in that language's comment syntax (`//` in JS, `--` in SQL, `/* */` in CSS, `<!-- -->` in HTML). Real projects are ordinary code and don't follow this format.
 
 ## Git workflow
 
