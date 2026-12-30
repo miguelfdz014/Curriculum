@@ -19,10 +19,10 @@ There is no dependency setup. A file can be run directly (`python3 PythonCurricu
 Four kinds of files, told apart by folder name, so keep the prefixes exact:
 - **Topic notes / lessons** (e.g. `AugmentedAssignments.py`, `IntegersAndFloats.py`): explain one concept and end with review questions.
 - **Workshops** (`WorkShop1.py`–`WorkShop5.py`): step-by-step exercises from the course. Each step's task is written as a comment. Some workshops end with a block of live, uncommented code that puts the steps together.
-- **Labs** (`Lab<Name>/Lab<Name>.py`, e.g. `LabTipCalculator`): the course gives a problem with no steps, and the user works out the program on their own. Use a `Lab: Build a ...` title banner, a section with the problem or user stories (copied from the course), then a `My Solution` section with the user's live, runnable code. Optional extra sections: `What I Learned` or `Review Questions`.
+- **Labs** (`Lab01/Lab01.py`, `Lab02/Lab02.py`, ...; numbered in course order with two digits, screenshots named to match, e.g. `Lab01_output.png` and `Lab01_tests.png`): the course gives a problem with no steps, and the user works out the program on their own. Use a `Lab 01: Build a ...` title banner, a section with the problem or user stories (copied from the course), then a `My Solution` section with the user's live, runnable code. Optional extra sections: `What I Learned` or `Review Questions`.
 - **Tests** (`Test<Name>/Test<Name>.py`, e.g. `TestGuessNumber`): the user's own practice programs, made outside the course. They are ordinary code and may skip the banners. A title banner and a short `Goal` section are welcome but not required.
 
-The prefix must be followed by a capital letter or a digit (`LabTipCalculator`, `Test1`), so a lesson named e.g. `Labels` or `Testing` stays a lesson.
+`Lab` must be followed by its two-digit number, and `Test` by a capital letter or a digit (`TestGuessNumber`, `Test1`), so a lesson named e.g. `Labels` or `Testing` stays a lesson.
 
 When writing code for the user (scripts, solutions, tools), comment it for a Python beginner: explain what each line or block does and name the Python feature being used. Never put personal or security-sensitive details in notes or generated files: no home folder paths, account names, emails, real names, passwords or API keys. Use relative paths.
 

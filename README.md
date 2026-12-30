@@ -26,7 +26,7 @@ Every program lives in its own folder with a matching file name, e.g. `PythonCur
 | --- | --- | --- |
 | Lesson | `Variables`, `StringSlicing`, ... | Notes on one concept, with examples and review questions |
 | Workshop | `WorkShop1`, `WorkShop2`, ... | Guided step-by-step exercises from the course |
-| Lab | `Lab<Name>` | A course problem I solve on my own, with no steps |
+| Lab | `Lab01`, `Lab02`, ... | A course problem I solve on my own, with no steps |
 | Test | `Test<Name>` | My own practice programs, built outside the course |
 
 ### Progress
@@ -37,5 +37,5 @@ Every program lives in its own folder with a matching file name, e.g. `PythonCur
 | 2. Working with Strings | Concatenation and interpolation, slicing · Workshop 2 |
 | 3. String Methods | Common string methods · Workshop 3 |
 | 4. Numbers | Integers and floats, augmented assignments, formatting numbers in f-strings · Workshop 4 |
-| 5. Conditionals and Booleans | Comparison operators, truthy and falsy values, boolean operators, identity operators · Workshop 5 · Lab: Travel Weather Planner |
+| 5. Conditionals and Booleans | Comparison operators, truthy and falsy values, boolean operators, identity operators · Workshop 5 · Lab 01: Travel Weather Planner |
 | 6. Functions | Built-in functions, defining and calling functions, parameters and arguments, positional and keyword arguments, return values, local and global scope · Workshop 6 · Workshop 7 · Workshop 8 |
