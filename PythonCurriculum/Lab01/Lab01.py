@@ -1,5 +1,5 @@
 # =============================================================================
-#  Lab: Build a Travel Weather Planner
+#  Lab 01: Build a Travel Weather Planner
 # =============================================================================
 #
 # For this lab, you will use conditional statements to determine whether
