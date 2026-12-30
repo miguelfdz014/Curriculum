@@ -59,12 +59,38 @@
 #  Review Questions
 # =============================================================================
 
-# Q: What does it mean that Python is dynamically typed?
-# A: Python determines the data type based on the assigned value.
+# Q1: What does it mean that Python is dynamically typed?
+# A:  Python determines the data type based on the assigned value.
 
-# Q: What is the difference between the integer and float data types?
-# A: Integers are whole numbers without decimals, while floats are numbers
-#    with decimal points.
+# Q2: What is the difference between the integer and float data types?
+# A:  Integers are whole numbers without decimals, while floats are numbers
+#     with decimal points.
 
-# Q: Which of the following is a true-or-false type in Python?
-# A: Boolean
+# Q3: Which of the following is a true-or-false type in Python?
+# A:  Boolean
+
+
+# =============================================================================
+#  Mini Program: Game Character Sheet
+# =============================================================================
+# This program describes a game character using the four core data types. At
+# the end, one variable changes type to prove that Python is dynamically
+# typed.
+#
+# The code below is left uncommented so you can run this file.
+
+# We never tell Python the type. It works it out from each value.
+character_name = 'Luna'  # String: text inside quotes
+lives = 3                # Integer: a whole number
+speed = 7.5              # Float: a number with a decimal point
+has_shield = True        # Boolean: only True or False
+
+print('Name:', character_name)    # Name: Luna
+print('Lives:', lives)            # Lives: 3
+print('Speed:', speed)            # Speed: 7.5
+print('Has shield:', has_shield)  # Has shield: True
+
+# Dynamic typing: the same variable can hold an integer now and a string
+# later, and Python does not complain.
+lives = 'Unlimited'
+print('Lives now:', lives)  # Lives now: Unlimited

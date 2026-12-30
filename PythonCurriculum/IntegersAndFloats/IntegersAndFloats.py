@@ -405,3 +405,40 @@
 
 # Q3: Which function returns the absolute value of a number?
 # A:  abs()
+
+
+# =============================================================================
+#  Mini Program: Pizza Party Calculator
+# =============================================================================
+# This program shares pizzas between friends. It proves how the number
+# operators and built-in functions from this lesson behave.
+#
+# The code below is left uncommented so you can run this file.
+
+friends = 5
+pizzas = 4
+slices = pizzas * 8  # Each pizza has 8 slices
+print('Slices:', slices)  # Slices: 32
+
+# Three ways to divide: / gives a float, // keeps only the whole part, and %
+# gives what is left over.
+print('Exact share:', slices / friends)    # Exact share: 6.4
+print('Whole slices:', slices // friends)  # Whole slices: 6
+print('Left over:', slices % friends)      # Left over: 2
+
+# The price arrives as text, so float() turns it into a number.
+price = float('12.99')
+each_pays = pizzas * price / friends
+
+# round() goes to the nearest value. int() just cuts the decimals off.
+print('Each pays:', round(each_pays, 2))    # Each pays: 10.39
+print('Without cents:', int(each_pays))     # Without cents: 10
+
+# abs() removes the minus sign: 40 - 52 is -12, so we are 12 short.
+print('Money missing:', abs(40 - 52))  # Money missing: 12
+
+# ** and pow() do the same thing: 12 * 12, the area of a square pizza box.
+print('Box area:', 12 ** 2, pow(12, 2))  # Box area: 144 144
+
+# Floats can have tiny rounding errors. This is normal, not a bug.
+print('0.1 + 0.2 =', 0.1 + 0.2)  # 0.1 + 0.2 = 0.30000000000000004

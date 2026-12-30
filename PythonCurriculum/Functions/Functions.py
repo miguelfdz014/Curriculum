@@ -166,3 +166,46 @@
 
 # Q3: What keyword is used to define a custom function in Python?
 # A:  def.
+
+
+# =============================================================================
+#  Mini Program: Mini Calculator
+# =============================================================================
+# This program defines three small functions and calls them. It proves how
+# arguments reach the parameters, and the difference between printing a result
+# and returning it.
+#
+# The code below is left uncommented so you can run this file.
+
+
+# def creates the function. Nothing runs until we call it by its name.
+def welcome():
+    print('Mini Calculator')
+
+
+# a and b are parameters: empty slots waiting for values.
+def subtract(a, b):
+    return a - b  # return sends the result back to whoever called
+
+
+# This one only prints. It has no return, so it gives back None.
+def show_sum(a, b):
+    print('Sum:', a + b)
+
+
+welcome()  # Mini Calculator
+
+# Positional arguments: the order matters.
+print('10 - 4 =', subtract(10, 4))  # 10 - 4 = 6
+print('4 - 10 =', subtract(4, 10))  # 4 - 10 = -6
+
+# Keyword arguments: Python matches them by name, so the order is free.
+print('With keywords:', subtract(b=4, a=10))  # With keywords: 6
+
+# A returned value can be saved and used again.
+result = subtract(10, 4)
+print('Doubled:', result * 2)  # Doubled: 12
+
+# show_sum() prints its answer, but there is nothing to save.
+saved = show_sum(3, 1)   # Sum: 4
+print('Saved:', saved)   # Saved: None

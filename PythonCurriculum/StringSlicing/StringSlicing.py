@@ -98,8 +98,8 @@
 # A helpful trick you can do with the step parameter is to reverse a string
 # by setting step to -1 and leaving start and stop blank:
 
-my_str = 'Hello World'
-print(my_str[::-1])  # dlroW olleH
+# my_str = 'Hello World'
+# print(my_str[::-1])  # dlroW olleH
 
 # How [::-1] works: a blank start and stop mean "the whole string," and a
 # step of -1 walks backward one character at a time, from the last character
@@ -110,8 +110,41 @@ print(my_str[::-1])  # dlroW olleH
 #  Review Questions
 # =============================================================================
 
-# Q: How do you extract a specific portion of a string in Python?
-# A: Use square brackets with start and stop positions.
+# Q1: How do you extract a specific portion of a string in Python?
+# A:  Use square brackets with start and stop positions.
 
-# Q: What is the outcome of 'Hello'[2:]?
-# A: llo
+# Q2: What is the outcome of 'Hello'[2:]?
+# A:  llo
+
+
+# =============================================================================
+#  Mini Program: Secret Word Slicer
+# =============================================================================
+# This program cuts one word into different pieces. It proves how start, stop
+# and step work, and that slicing never changes the original string.
+#
+# The code below is left uncommented so you can run this file.
+
+#     P   y   t   h   o   n
+#     0   1   2   3   4   5
+word = 'Python'
+
+# One index gives you one character. Negative indices count from the end.
+print('First letter:', word[0])  # First letter: P
+print('Last letter:', word[-1])  # Last letter: n
+
+# [start:stop] stops BEFORE the stop index, so index 4 is not included.
+print('From 1 to 4:', word[1:4])  # From 1 to 4: yth
+
+# A blank start means "from the beginning". A blank stop means "to the end".
+print('First two:', word[:2])   # First two: Py
+print('The rest:', word[2:])    # The rest: thon
+
+# The third number is the step: 2 takes every second letter.
+print('Every second:', word[::2])  # Every second: Pto
+
+# A step of -1 walks backward, which reverses the word.
+print('Reversed:', word[::-1])  # Reversed: nohtyP
+
+# After all that slicing, the original word is still the same.
+print('Original:', word)  # Original: Python

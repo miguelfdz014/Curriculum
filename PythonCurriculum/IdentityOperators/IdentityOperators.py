@@ -89,3 +89,35 @@
 # Q3: A variable named response contains True for yes, False for no, or None
 #     for no answer. Which condition checks only for a missing answer?
 # A:  response is None
+
+
+# =============================================================================
+#  Mini Program: Survey Answer Checker
+# =============================================================================
+# This program checks two survey answers: one is missing and one is "no". It
+# proves that None and False are different, and that "is" and == do not ask
+# the same question.
+#
+# The code below is left uncommented so you can run this file.
+
+first_answer = None    # The person did not answer
+second_answer = False  # The person answered "no"
+
+# "not" cannot tell them apart, because None and False are both falsy.
+print(not first_answer, not second_answer)  # True True
+
+# "is None" can tell them apart: only the first answer is missing.
+print(first_answer is None, second_answer is None)  # True False
+
+if second_answer is not None:
+    print('The second person answered')  # The second person answered
+
+# These two lists look the same, but they are two separate objects.
+list_a = [1, 2]
+list_b = [1, 2]
+print('Same value?', list_a == list_b)   # Same value? True
+print('Same object?', list_a is list_b)  # Same object? False
+
+# This does not copy the list. It gives the same list a second name.
+list_c = list_a
+print('Same object now?', list_a is list_c)  # Same object now? True

@@ -12,28 +12,28 @@
 # -----------------------------------------------------------------------------
 # Here is an example variable:
 
-developer = 'Devin'
+# developer = 'Devin'
 
 # To see what type `developer` is, you can use the type() function like this:
 
-print(type(developer))  # <class 'str'>
+# print(type(developer))  # <class 'str'>
 
 # The output <class 'str'> means that `developer` is a string.
 #
 # Here are the data types you have learned so far, along with what type()
 # prints for each one:
 
-my_integer_var = 10
-print(type(my_integer_var))  # <class 'int'>
+# my_integer_var = 10
+# print(type(my_integer_var))  # <class 'int'>
 
-my_float_var = 4.50
-print(type(my_float_var))  # <class 'float'>
+# my_float_var = 4.50
+# print(type(my_float_var))  # <class 'float'>
 
-my_string_var = 'hello'
-print(type(my_string_var))  # <class 'str'>
+# my_string_var = 'hello'
+# print(type(my_string_var))  # <class 'str'>
 
-my_boolean_var = True
-print(type(my_boolean_var))  # <class 'bool'>
+# my_boolean_var = True
+# print(type(my_boolean_var))  # <class 'bool'>
 
 
 # -----------------------------------------------------------------------------
@@ -45,7 +45,7 @@ print(type(my_boolean_var))  # <class 'bool'>
 #
 # Here is an example variable with a string assigned to it:
 
-account_balance = '12'
+# account_balance = '12'
 
 # If you try to perform a mathematical operation like division using the
 # `account_balance` variable, you will get an error:
@@ -60,7 +60,7 @@ account_balance = '12'
 # To see whether `account_balance` is an integer, you can check using
 # isinstance():
 
-print(isinstance(account_balance, int))  # False
+# print(isinstance(account_balance, int))  # False
 
 # Note: the original lesson wrote `isinstance(account_balance, int)` without
 # print(), so nothing showed up in the terminal. Wrapping it in print()
@@ -79,8 +79,8 @@ print(isinstance(account_balance, int))  # False
 # tuple of types. Here is an example checking whether the balance is an int
 # or a float:
 
-account_balance = 12
-print(isinstance(account_balance, (int, float)))  # True
+# account_balance = 12
+# print(isinstance(account_balance, (int, float)))  # True
 
 # In this example, `account_balance` is an integer, so isinstance() returns
 # True. If it were 12.0, isinstance() would still return True, because you
@@ -95,15 +95,46 @@ print(isinstance(account_balance, (int, float)))  # True
 #  Review Questions
 # =============================================================================
 
-# Q: What will be the output of the following code?
-#        developer = 'Devin'
-#        print(type(developer))
-# A: <class 'str'>
+# Q1: What will be the output of the following code?
+#         developer = 'Devin'
+#         print(type(developer))
+# A:  <class 'str'>
 
-# Q: Which function is used to check whether a variable is a specific type?
-# A: isinstance()
+# Q2: Which function is used to check whether a variable is a specific type?
+# A:  isinstance()
 
-# Q: What will be returned in this use of the isinstance() function?
-#        account_balance = 12
-#        isinstance(account_balance, (int, float))
-# A: True
+# Q3: What will be returned in this use of the isinstance() function?
+#         account_balance = 12
+#         isinstance(account_balance, (int, float))
+# A:  True
+
+
+# =============================================================================
+#  Mini Program: Type Inspector
+# =============================================================================
+# This program inspects two values that look almost the same: '12' and 12.
+# It proves that the quotation marks change the type, and that isinstance()
+# answers with True or False.
+#
+# The code below is left uncommented so you can run this file.
+
+text_balance = '12'  # Quotes make this a string
+real_balance = 12    # No quotes, so this is an integer
+
+# type() tells you which type a value has.
+print(type(text_balance))  # <class 'str'>
+print(type(real_balance))  # <class 'int'>
+
+# isinstance() asks a yes-or-no question: "is this value an int?"
+print('Is text_balance an int?', isinstance(text_balance, int))
+# Is text_balance an int? False
+print('Is real_balance an int?', isinstance(real_balance, int))
+# Is real_balance an int? True
+
+# Put several types inside parentheses (a tuple) to accept any of them.
+price = 12.0
+print('Is price a number?', isinstance(price, (int, float)))
+# Is price a number? True
+
+# real_balance is a number, so it is safe to do math with it.
+print('Half of the balance:', real_balance / 2)  # Half of the balance: 6.0

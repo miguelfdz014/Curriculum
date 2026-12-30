@@ -211,3 +211,40 @@
 # Q3: What happens when Python evaluates the expression x or y?
 # A:  If x is truthy, it returns x and skips evaluating y. Otherwise, it
 #     returns y.
+
+
+# =============================================================================
+#  Mini Program: Club Door Check
+# =============================================================================
+# This program decides who can enter a club. It proves which values count as
+# true or false, how and, or and not work, and that Python stops early
+# (short-circuiting) when it already knows the answer.
+#
+# The code below is left uncommented so you can run this file.
+
+guest_name = ''  # An empty string is falsy
+age = 20         # A number other than zero is truthy
+has_ticket = False
+is_vip = True
+
+# bool() shows how Python sees each value.
+print('Is the name truthy?', bool(guest_name))  # Is the name truthy? False
+print('Is the age truthy?', bool(age))          # Is the age truthy? True
+
+# or returns the first truthy value, so it can fill in a missing name.
+print('Hello,', guest_name or 'Guest')  # Hello, Guest
+
+# and needs both sides to be true. or needs only one. The parentheses make
+# Python check the "or" part first.
+if age >= 18 and (has_ticket or is_vip):
+    print('You can come in')  # You can come in
+else:
+    print('Sorry, not tonight')
+
+# not flips the value: not False is True.
+if not has_ticket:
+    print('VIP guests need no ticket')  # VIP guests need no ticket
+
+# Short-circuit proof: 10 / 0 normally crashes the program. Here it never
+# runs, because 0 is falsy and "and" stops right there.
+print('Short-circuit:', 0 and 10 / 0)  # Short-circuit: 0

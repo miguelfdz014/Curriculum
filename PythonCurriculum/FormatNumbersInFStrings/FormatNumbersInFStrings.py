@@ -113,3 +113,34 @@
 
 # Q3: What does the expression f"{value:.2f}" do when formatting a number?
 # A:  It displays the value with exactly two digits after the decimal point.
+
+
+# =============================================================================
+#  Mini Program: Price Tag
+# =============================================================================
+# This program prints a price tag. It proves that :.2f changes how a number
+# looks, not the number itself, and shows how that differs from round().
+#
+# The code below is left uncommented so you can run this file.
+
+price = 19.5
+
+# round() returns a number, and Python hides the zero at the end.
+print('With round():', round(price, 2))  # With round(): 19.5
+
+# :.2f always shows two decimal places, so it looks like a real price.
+price_tag = f'{price:.2f}'
+print('With :.2f:', price_tag)  # With :.2f: 19.50
+
+# The price tag is text, but the price is still a number.
+print(type(price_tag))  # <class 'str'>
+print(type(price))      # <class 'float'>
+
+# So we keep using price for the math, and only format the final result.
+total = price * 3
+print(f'Total for 3: ${total:.2f}')  # Total for 3: $58.50
+
+# Formatting also rounds long numbers, but only on the screen.
+weight = 2.34567
+print(f'Weight: {weight:.2f} kg')   # Weight: 2.35 kg
+print('Real weight:', weight)       # Real weight: 2.34567

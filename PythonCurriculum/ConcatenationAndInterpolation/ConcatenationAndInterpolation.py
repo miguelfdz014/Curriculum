@@ -80,15 +80,15 @@
 # formatted string literal), which lets you handle interpolation with a
 # compact and readable syntax. Here's an example:
 
-name = 'John Doe'
-age = 26
+# name = 'John Doe'
+# age = 26
 
-name_and_age = f'My name is {name} and I am {age} years old'
-print(name_and_age)  # My name is John Doe and I am 26 years old
+# name_and_age = f'My name is {name} and I am {age} years old'
+# print(name_and_age)  # My name is John Doe and I am 26 years old
 
-num1 = 5
-num2 = 10
-print(f'The sum of {num1} and {num2} is {num1 + num2}')
+# num1 = 5
+# num2 = 10
+# print(f'The sum of {num1} and {num2} is {num1 + num2}')
 # The sum of 5 and 10 is 15
 
 # Notice that you don't need to convert non-string types with str(). In the
@@ -100,11 +100,48 @@ print(f'The sum of {num1} and {num2} is {num1 + num2}')
 #  Review Questions
 # =============================================================================
 
-# Q: What operator can you use to concatenate strings in Python?
-# A: The + operator.
+# Q1: What operator can you use to concatenate strings in Python?
+# A:  The + operator.
 
-# Q: What does the str() function do?
-# A: It returns a string version of the given value.
+# Q2: What does the str() function do?
+# A:  It returns a string version of the given value.
 
-# Q: What is string interpolation?
-# A: The process of inserting variables and expressions into a string.
+# Q3: What is string interpolation?
+# A:  The process of inserting variables and expressions into a string.
+
+
+# =============================================================================
+#  Mini Program: Name Tag Maker
+# =============================================================================
+# This program builds a name tag in different ways. It proves that + joins
+# strings, * repeats them, and an f-string does the same job with less work.
+#
+# The code below is left uncommented so you can run this file.
+
+first_name = 'Alex'
+last_name = 'Rivers'
+age = 30
+
+# The * operator repeats a string, which is handy for drawing lines.
+line = '=' * 20
+print(line)  # ====================
+
+# The + operator joins strings. We add the space ourselves with ' '.
+full_name = first_name + ' ' + last_name
+print(full_name)  # Alex Rivers
+
+# age is a number, so str() turns it into text before we join it.
+age_text = 'Age: ' + str(age)
+print(age_text)  # Age: 30
+
+# += adds more text to the end of the same variable.
+age_text += ' years'
+print(age_text)  # Age: 30 years
+
+# An f-string puts the values straight inside {}. No + or str() needed.
+print(f'Hi, I am {full_name} and I am {age}')
+# Hi, I am Alex Rivers and I am 30
+
+# You can even do math inside the braces.
+print(f'Next year I will be {age + 1}')  # Next year I will be 31
+print(line)  # ====================

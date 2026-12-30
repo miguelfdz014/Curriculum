@@ -123,3 +123,38 @@
 # Q3: Which augmented assignment operator raises a variable to a power and
 #     stores the result back in the variable?
 # A:  **=
+
+
+# =============================================================================
+#  Mini Program: Score Tracker
+# =============================================================================
+# This program follows one game score as it goes through all seven augmented
+# assignments. It proves that each one updates the same variable, so the next
+# line always starts from the new value.
+#
+# The code below is left uncommented so you can run this file.
+
+score = 10
+print('Start:', score)  # Start: 10
+
+score += 5  # Same as score = score + 5
+print('Found a coin (+= 5):', score)  # Found a coin (+= 5): 15
+
+score *= 4  # 15 * 4
+print('Bonus round (*= 4):', score)  # Bonus round (*= 4): 60
+
+score -= 10  # 60 - 10
+print('Hit a trap (-= 10):', score)  # Hit a trap (-= 10): 50
+
+score //= 7  # 50 / 7 is 7.14..., and // keeps only the 7
+print('Split by team (//= 7):', score)  # Split by team (//= 7): 7
+
+score **= 2  # 7 * 7
+print('Power up (**= 2):', score)  # Power up (**= 2): 49
+
+score %= 10  # 49 divided by 10 leaves a remainder of 9
+print('Keep the remainder (%= 10):', score)
+# Keep the remainder (%= 10): 9
+
+score /= 2  # / always gives a float, so the score is now 4.5
+print('Final score (/= 2):', score)  # Final score (/= 2): 4.5
